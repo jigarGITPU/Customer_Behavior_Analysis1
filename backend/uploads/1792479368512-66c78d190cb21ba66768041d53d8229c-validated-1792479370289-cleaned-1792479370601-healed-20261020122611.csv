@@ -1,0 +1,201 @@
+EmployeeID,Age,Gender,Department,JobRole,Education,BusinessTravel,DistanceFromHome,MonthlyIncome,StockOptionLevel,EnvironmentSatisfaction,Attrition,RelationshipSatisfaction,WorkLifeBalance,PerformanceRating,YearsAtCompany,YearsInCurrentRole,YearsWithCurrentManager,YearsSinceLastPromotion,TrainingTimesLastYear,OverTime,NumCompaniesWorked,PercentSalaryHike,MaritalStatus,LastWorkingDate
+EMP1001,23,Male,Marketing,HR Executive,Bachelor,Travel_Frequently,30,99873,1,4,2,1,3,4,30,12,5,6,1,True,4,21,Married,2026-05-06
+EMP1002,37,Male,HR,Executive,Master,Travel_Rarely,31,68137,0,1,4,3,1,4,29,1,6,1,5,True,4,20,Married,2025-07-13
+EMP1003,39,Male,HR,Analyst,PhD,Travel_Rarely,28,51618,2,3,3,4,4,4,20,14,15,0,4,True,2,27,Divorced,2025-05-24
+EMP1004,22,Female,Finance,Sales Executive,Bachelor,Travel_Frequently,8,74016,0,4,2,4,1,3,4,1,14,8,5,False,3,11,Married,2025-04-26
+EMP1005,50,Male,Operations,Developer,Master,Non-Travel,22,102651,2,4,1,2,2,3,19,8,12,9,6,True,6,14,Married,2026-02-12
+EMP1006,33,Male,Operations,Executive,Master,Travel_Frequently,21,108350,3,4,2,3,1,4,14,2,9,1,3,True,4,23,Married,2025-05-07
+EMP1007,28,Female,Marketing,Manager,Diploma,Travel_Frequently,9,29649,3,4,1,2,4,3,3,14,7,8,3,False,4,16,Married,2025-06-21
+EMP1008,21,Female,Marketing,Manager,Bachelor,Travel_Frequently,21,69649,3,1,3,3,1,3,19,6,0,6,0,False,6,17,Divorced,2026-05-03
+EMP1009,37,Female,HR,Executive,Master,Travel_Rarely,39,66260,2,4,4,1,1,3,20,8,0,2,1,True,1,18,Married,2025-04-07
+EMP1010,48,Female,IT,Sales Executive,PhD,Non-Travel,35,18188,3,2,3,4,2,3,8,18,15,8,0,False,0,12,Single,2025-11-12
+EMP1011,48,Female,Finance,Developer,Master,Travel_Rarely,12,19155,3,2,4,3,2,3,4,10,11,6,5,False,8,17,Married,2026-05-15
+EMP1012,46,Male,HR,Sales Executive,Diploma,Non-Travel,15,61440,0,2,1,4,3,3,14,3,6,1,6,False,3,29,Married,2026-02-08
+EMP1013,47,Male,Sales,Analyst,Diploma,Travel_Rarely,29,32171,1,1,4,3,3,3,30,11,10,9,5,False,0,27,Divorced,2025-08-11
+EMP1014,32,Female,HR,Executive,Master,Travel_Frequently,22,94249,3,1,2,1,1,4,1,8,4,4,4,False,5,17,Single,2025-05-08
+EMP1015,33,Female,HR,Developer,PhD,Non-Travel,33,76304,2,2,2,1,2,3,21,1,3,5,6,True,2,21,Single,2026-01-10
+EMP1016,53,Female,Operations,Manager,Bachelor,Travel_Frequently,20,62162,0,1,3,4,2,4,18,6,1,6,4,True,4,19,Married,2025-03-28
+EMP1017,39,Male,Operations,HR Executive,Master,Non-Travel,32,34686,3,2,2,4,1,4,0,8,14,5,4,True,7,23,Single,2025-07-28
+EMP1018,28,Male,Operations,HR Executive,Master,Travel_Rarely,21,94152,3,4,1,2,1,4,14,19,0,7,3,False,3,19,Single,2025-02-03
+EMP1019,51,Female,HR,HR Executive,Diploma,Travel_Frequently,17,31364,1,2,1,1,1,4,15,1,13,6,3,False,0,15,Divorced,2025-04-22
+EMP1020,48,Female,Finance,Analyst,Diploma,Travel_Frequently,35,113834,1,1,4,1,4,4,27,17,10,2,1,True,3,12,Single,2025-07-10
+EMP1021,42,Male,Marketing,Analyst,PhD,Travel_Rarely,36,24859,1,1,2,4,4,4,22,14,12,10,3,True,3,24,Married,2025-03-10
+EMP1022,42,Male,Sales,Developer,Master,Travel_Rarely,12,94316,0,3,2,3,1,3,4,2,15,8,6,True,6,10,Divorced,2025-01-27
+EMP1023,43,Female,Finance,Manager,Bachelor,Travel_Rarely,16,95025,3,1,4,4,4,3,9,6,5,0,3,True,5,19,Single,2025-08-02
+EMP1024,25,Male,Marketing,Analyst,Master,Non-Travel,6,93807,0,1,2,4,1,3,10,10,0,2,6,False,1,12,Divorced,2025-01-05
+EMP1025,,Male,HR,HR Executive,Diploma,Non-Travel,35,63345,0,4,3,4,1,3,18,15,10,2,6,False,1,15,Single,2026-01-09
+EMP1026,Unknown,Male,HR,HR Executive,Bachelor,Travel_Frequently,34,72991,0,4,3,4,1,4,26,5,10,0,1,False,8,23,Married,2026-01-21
+EMP1027,38,Female,Operations,Sales Executive,Diploma,Travel_Frequently,21,41664,1,2,3,4,1,3,13,0,9,8,2,True,2,30,Single,2025-10-29
+EMP1028,51,Male,Marketing,Manager,PhD,Non-Travel,10,87651,0,4,2,2,2,3,15,3,12,3,2,False,8,14,Divorced,2025-10-11
+EMP1029,58,Female,HR,Executive,Bachelor,Non-Travel,38,81791,2,4,2,1,3,3,1,2,1,8,4,False,0,28,Single,2025-07-19
+EMP1030,43,Female,Marketing,Sales Executive,Bachelor,Non-Travel,23,116643,0,4,2,4,1,3,24,11,9,0,5,False,0,15,Married,2025-03-25
+EMP1031,46,Female,Finance,Sales Executive,Master,Travel_Rarely,39,28991,0,4,4,2,2,4,18,20,6,5,0,False,8,10,Divorced,2025-10-11
+EMP1032,45,Male,Marketing,Developer,Diploma,Travel_Rarely,21,106300,3,2,1,3,1,4,13,2,13,4,3,True,3,23,Divorced,2025-07-28
+EMP1033,56,Female,Marketing,Manager,PhD,Non-Travel,24,115424,3,4,2,4,1,3,1,6,0,6,2,False,1,25,Married,2025-08-23
+EMP1034,23,Female,Finance,Sales Executive,PhD,Travel_Rarely,5,111953,3,1,3,3,3,3,10,18,11,2,2,False,4,12,Divorced,2025-08-13
+EMP1035,44,Female,Operations,Executive,Bachelor,Travel_Rarely,28,20948,0,3,4,2,4,3,27,2,5,4,3,True,1,21,Divorced,2025-04-26
+EMP1036,39,Female,Sales,Executive,Diploma,Travel_Rarely,8,92314,2,2,3,2,3,4,3,12,14,2,0,False,3,30,Married,2025-08-01
+EMP1037,39,Male,IT,Sales Executive,Master,Travel_Frequently,27,29261,2,2,3,4,1,4,6,17,0,1,6,True,8,24,Married,2026-02-02
+EMP1038,53,Female,Sales,Developer,Diploma,Travel_Rarely,6,18987,0,1,1,4,3,3,4,11,13,1,6,False,2,25,Single,2025-12-16
+EMP1039,56,Male,Operations,Developer,Diploma,Travel_Frequently,22,20898,2,2,4,2,4,4,11,0,4,10,4,True,2,24,Married,2025-10-20
+EMP1040,27,Male,Operations,Manager,PhD,Non-Travel,6,89359,3,4,3,1,4,4,20,6,10,8,4,False,3,30,Single,2026-04-20
+EMP1041,35,Male,Finance,Executive,Bachelor,Travel_Rarely,6,89554,2,3,3,2,3,4,20,9,10,10,1,False,4,22,Single,2026-04-28
+EMP1042,49,Female,IT,HR Executive,Bachelor,Travel_Rarely,13,24650,1,4,4,3,1,3,7,20,4,2,4,False,3,19,Divorced,2025-12-19
+EMP1043,52,Male,Marketing,Executive,Bachelor,Travel_Frequently,11,44288,0,4,1,2,4,3,13,0,1,3,5,False,5,10,Single,2025-09-14
+EMP1044,53,Male,Operations,Executive,PhD,Non-Travel,36,39673,1,2,4,3,3,3,29,19,8,2,5,False,7,22,Divorced,2025-11-12
+EMP1010,22,Female,IT,Developer,Master,Travel_Rarely,13,67712,3,1,2,1,4,4,11,3,11,10,5,False,2,30,Divorced,2025-07-24
+EMP1046,37,Female,Finance,HR Executive,Master,Travel_Frequently,17,29715,2,3,3,1,1,4,15,13,0,3,6,True,1,22,Divorced,2025-06-17
+EMP1047,56,Female,Operations,HR Executive,Bachelor,Non-Travel,39,93827,2,4,3,2,4,3,26,8,11,8,0,False,5,15,Divorced,2026-02-02
+EMP1048,46,Male,HR,Manager,Diploma,Travel_Frequently,10,58677,0,1,4,4,2,4,30,13,13,0,0,False,7,25,Single,2025-02-21
+EMP1049,56,Female,Marketing,Sales Executive,Bachelor,Travel_Rarely,9,39196,1,3,1,2,4,4,2,2,15,10,0,True,1,10,Married,2025-02-18
+EMP1050,36,Female,Operations,Executive,Diploma,Travel_Frequently,20,78784,1,4,2,1,1,4,5,11,7,0,4,False,0,28,Married,2025-08-25
+EMP1051,52,Male,Finance,Manager,Bachelor,Non-Travel,21,76686,1,3,4,1,2,3,25,14,6,8,1,True,4,16,Single,2025-09-08
+EMP1052,56,Male,Finance,Developer,PhD,Travel_Frequently,14,80231,1,1,4,1,2,4,29,19,12,10,6,True,2,23,Divorced,2025-11-15
+EMP1053,43,Male,Operations,Executive,PhD,Non-Travel,9,25507,0,1,4,4,2,4,18,8,13,5,1,False,0,16,Married,2025-04-26
+EMP1054,38,Male,Marketing,HR Executive,Diploma,Non-Travel,21,108124,1,2,2,1,2,3,1,2,13,5,1,False,5,23,Divorced,2025-09-27
+EMP1055,52,Female,Sales,Sales Executive,PhD,Travel_Rarely,26,91511,3,2,1,3,4,4,8,1,11,2,5,False,1,28,Divorced,2025-12-31
+EMP1056,22,Female,HR,Executive,PhD,Travel_Frequently,10,38506,1,3,2,2,1,3,22,11,15,2,6,False,6,24,Single,2025-05-06
+EMP1057,31,Male,Operations,Sales Executive,PhD,Travel_Frequently,13,111385,2,1,4,1,1,3,13,6,4,4,2,False,2,25,Married,2025-10-18
+EMP1058,55,Male,HR,HR Executive,Master,Travel_Frequently,20,84039,1,4,2,3,4,3,5,0,8,9,4,True,7,29,Single,2025-04-24
+EMP1059,58,Female,Operations,HR Executive,PhD,Travel_Frequently,31,85019,0,2,4,4,4,3,2,9,3,0,6,True,5,21,Married,2025-10-15
+EMP1060,22,Male,Finance,Analyst,Bachelor,Travel_Frequently,35,70707,0,1,4,4,1,4,26,19,9,7,5,True,2,11,Single,2025-08-05
+EMP1061,32,Female,HR,HR Executive,Bachelor,Non-Travel,8,112342,1,2,2,2,3,4,13,6,4,1,5,False,6,23,Divorced,2025-06-08
+EMP1062,47,Male,Sales,Executive,Master,Non-Travel,37,26033,1,2,2,4,2,4,0,18,6,3,2,True,6,27,Single,2025-06-24
+EMP1063,59,Female,HR,Manager,Master,Travel_Rarely,34,76656,0,1,2,4,3,4,11,7,2,2,5,False,3,25,Divorced,2025-11-07
+EMP1064,30,Male,IT,HR Executive,Diploma,Travel_Frequently,20,86944,2,3,2,4,3,4,17,20,2,10,1,True,6,22,Divorced,2026-01-18
+EMP1065,21,Male,Finance,HR Executive,PhD,Travel_Frequently,10,70803,0,1,3,4,2,3,30,20,2,1,0,True,4,22,Married,2025-09-20
+EMP1066,26,Female,IT,Analyst,Bachelor,Travel_Rarely,8,57294,3,3,4,4,4,3,25,12,1,10,5,False,1,10,Divorced,2025-03-14
+EMP1067,24,Female,Finance,HR Executive,Bachelor,Travel_Frequently,4,58290,1,4,2,1,1,4,28,18,2,1,2,True,0,23,Single,2025-05-22
+EMP1068,26,Female,Finance,Developer,Diploma,Travel_Frequently,4,53598,0,4,2,1,4,3,28,16,10,3,0,True,1,20,Divorced,2025-01-25
+EMP1069,27,Male,Marketing,Executive,Bachelor,Travel_Frequently,36,117437,3,3,1,4,2,4,15,15,12,8,6,True,1,18,Single,2025-12-17
+EMP1070,43,Male,Finance,Executive,Bachelor,Non-Travel,9,21609,2,3,1,1,3,4,27,4,15,4,0,False,2,10,Married,2025-09-11
+EMP1071,42,Female,Finance,HR Executive,Bachelor,Travel_Rarely,9,23945,0,3,3,4,2,3,27,0,7,7,4,True,0,12,Divorced,2026-05-14
+EMP1072,42,Male,Finance,Executive,Bachelor,Travel_Frequently,11,31001,0,2,1,4,1,4,18,0,2,1,2,True,8,11,Married,2026-04-21
+EMP1073,60,Male,Operations,HR Executive,Master,Travel_Frequently,8,65761,2,2,2,2,3,3,4,5,1,3,5,False,8,13,Married,2026-03-08
+EMP1074,42,Female,IT,Developer,Master,Non-Travel,30,109886,0,3,3,3,1,4,1,1,10,8,4,False,3,24,Divorced,2025-04-28
+EMP1075,47,Male,Sales,Developer,Master,Travel_Rarely,26,48105,0,1,2,4,4,4,2,20,4,1,5,True,8,14,Married,2026-01-20
+EMP1076,58,Female,HR,HR Executive,Bachelor,Non-Travel,6,19175,1,2,1,2,3,4,29,3,4,2,3,True,7,12,Single,2025-09-07
+EMP1077,35,Female,HR,Manager,Bachelor,Travel_Frequently,2,107644,3,3,4,2,4,4,15,8,2,3,0,True,5,23,Divorced,2025-03-06
+EMP1078,49,Female,IT,Analyst,Bachelor,Non-Travel,25,53391,3,1,3,3,1,3,5,8,0,3,0,True,0,29,Divorced,2025-12-22
+EMP1079,27,Female,Sales,Executive,Diploma,Travel_Rarely,19,51430,3,1,3,2,4,3,10,19,0,3,1,True,1,28,Divorced,2025-10-05
+EMP1080,49,Female,Sales,Analyst,Master,Travel_Frequently,33,109722,1,4,4,4,4,4,24,8,6,9,3,False,6,21,Married,2025-08-09
+EMP1081,35,Male,Operations,Manager,Diploma,Non-Travel,26,106704,0,4,1,2,4,4,10,18,0,9,0,True,0,13,Single,2026-01-24
+EMP1082,58,Female,Marketing,Manager,Bachelor,Travel_Frequently,10,50169,3,2,3,4,4,3,27,14,0,7,5,False,4,27,Single,2025-12-22
+EMP1083,38,Male,Sales,HR Executive,Bachelor,Travel_Rarely,30,115960,3,3,2,2,4,3,19,3,8,2,5,True,8,19,Single,2025-02-17
+EMP1084,28,Female,HR,Developer,Bachelor,Non-Travel,38,67941,1,4,1,4,3,4,24,12,15,4,0,False,8,10,Single,2025-02-14
+EMP1085,30,Male,Operations,Developer,Bachelor,Non-Travel,5,36272,1,2,3,2,2,4,1,12,2,7,1,False,5,27,Single,2025-11-02
+EMP1086,36,Male,IT,Sales Executive,Diploma,Non-Travel,34,81324,1,1,1,3,2,3,0,4,7,0,5,False,3,14,Married,2025-04-26
+EMP1087,39,Female,Finance,Sales Executive,Bachelor,Travel_Rarely,34,110866,2,4,4,1,2,3,22,9,4,10,1,False,6,29,Single,2025-07-25
+EMP1088,47,Male,Operations,Sales Executive,PhD,Travel_Rarely,10,114508,2,3,4,3,3,4,26,2,2,2,1,False,8,29,Single,2025-06-05
+EMP1089,39,Male,Sales,Sales Executive,Diploma,Travel_Frequently,16,50036,2,3,2,1,1,4,2,13,15,10,1,False,2,14,Single,2025-03-10
+EMP1090,22,Female,Marketing,Developer,Bachelor,Travel_Rarely,37,89678,1,3,3,4,2,4,3,20,13,5,2,False,8,13,Divorced,2026-04-30
+EMP1091,58,Female,Finance,Sales Executive,Bachelor,Non-Travel,4,110121,0,1,4,4,4,3,12,2,14,9,4,True,5,29,Divorced,2026-01-08
+EMP1092,43,Male,Finance,Analyst,Master,Travel_Rarely,27,84969,2,4,3,3,3,4,5,12,5,8,0,False,8,18,Married,2026-03-22
+EMP1093,28,Male,HR,Sales Executive,Bachelor,Travel_Frequently,6,27270,2,1,1,1,4,3,30,15,5,3,4,False,5,27,Married,2025-12-01
+EMP1094,60,Male,IT,Developer,Master,Non-Travel,14,81747,3,2,3,3,1,4,20,0,14,5,0,False,6,28,Divorced,2025-06-06
+EMP1095,60,Male,Finance,HR Executive,Bachelor,Non-Travel,35,119865,2,1,4,4,1,3,12,16,14,5,6,True,8,11,Divorced,2025-04-05
+EMP1096,38,Female,Sales,HR Executive,Bachelor,Non-Travel,12,65053,3,2,2,1,3,3,30,10,8,9,6,True,7,17,Single,2025-01-10
+EMP1097,23,Female,HR,Executive,PhD,Travel_Rarely,4,77649,2,4,1,2,3,4,23,13,11,0,1,True,0,21,Married,2025-10-24
+EMP1098,58,Male,HR,Executive,PhD,Travel_Frequently,25,109709,3,1,4,3,4,4,20,14,9,6,4,False,7,30,Divorced,2026-01-10
+EMP1099,60,Female,Marketing,Manager,Bachelor,Travel_Frequently,13,74799,0,2,1,2,2,4,6,7,15,4,6,False,6,13,Single,2025-03-11
+EMP1100,40,Female,Finance,Executive,PhD,Travel_Rarely,26,80170,0,1,2,2,1,4,15,1,4,3,4,False,0,11,Divorced,2026-03-06
+EMP1101,43,Male,Sales,Executive,Bachelor,Travel_Rarely,27,114112,3,1,3,4,4,4,6,8,3,1,0,False,8,11,Divorced,2025-04-29
+EMP1102,43,Female,IT,Sales Executive,Diploma,Non-Travel,11,88104,2,3,2,1,3,4,3,11,15,10,4,False,1,19,Single,2025-06-08
+EMP1103,60,Male,HR,HR Executive,Diploma,Non-Travel,9,51747,3,1,2,4,2,3,13,2,3,3,5,False,1,11,Single,2026-04-16
+EMP1104,23,Female,Operations,Manager,PhD,Travel_Rarely,19,65301,1,4,1,4,4,4,25,6,6,10,3,True,3,17,Single,2025-01-20
+EMP1105,46,Male,Marketing,Manager,Diploma,Non-Travel,24,67408,0,3,2,4,2,3,14,19,3,10,2,False,7,15,Single,2025-09-11
+EMP1106,39,Male,Marketing,Sales Executive,Bachelor,Non-Travel,17,23223,0,3,4,1,4,4,18,3,2,8,5,True,5,16,Married,2026-02-24
+EMP1107,43,Female,IT,HR Executive,PhD,Travel_Rarely,39,45520,2,2,4,4,3,3,1,14,8,8,5,False,7,24,Divorced,2025-06-14
+EMP1108,26,Female,HR,Developer,PhD,Travel_Frequently,20,103713,3,4,1,3,1,4,11,11,0,7,3,True,6,26,Divorced,2026-01-16
+EMP1109,58,Male,Finance,Developer,Bachelor,Travel_Rarely,20,119134,2,2,1,1,3,3,19,2,14,10,2,True,1,20,Married,2025-11-12
+EMP1110,24,Female,Operations,HR Executive,Bachelor,Travel_Frequently,10,48407,3,3,4,4,2,4,30,11,9,6,6,False,8,10,Married,2025-03-20
+EMP1111,56,Male,Marketing,Executive,Master,Travel_Rarely,35,94830,1,1,4,4,4,3,9,19,10,1,5,False,7,23,Divorced,2025-03-01
+EMP1112,39,Female,Marketing,Analyst,PhD,Travel_Frequently,14,81955,1,1,4,2,4,4,20,3,3,8,6,True,1,12,Divorced,2025-09-26
+EMP1113,33,Female,IT,Sales Executive,Master,Non-Travel,34,59220,1,4,1,4,2,4,30,12,2,10,3,True,1,28,Married,2025-11-09
+EMP1114,27,Female,Sales,HR Executive,Bachelor,Non-Travel,26,77117,1,2,1,2,3,4,20,16,1,5,0,False,3,27,Married,2026-02-06
+EMP1115,48,Female,Finance,Manager,Bachelor,Travel_Rarely,27,98191,3,1,3,2,1,4,18,3,5,3,6,False,2,24,Married,2025-09-03
+EMP1116,47,Female,Finance,Executive,PhD,Travel_Frequently,26,18487,3,1,1,2,3,3,11,10,7,5,3,False,7,27,Married,2025-05-24
+EMP1117,56,Male,Operations,Executive,PhD,Non-Travel,13,102750,0,3,4,3,1,3,4,17,8,5,2,True,0,12,Divorced,2025-09-18
+EMP1118,49,Male,HR,Sales Executive,PhD,Travel_Rarely,20,50254,3,4,2,4,2,4,26,16,9,2,3,False,4,26,Single,2026-02-21
+EMP1119,38,Male,Finance,Executive,PhD,Travel_Rarely,6,71745,1,3,1,2,2,3,29,17,13,5,4,True,5,18,Divorced,2025-11-18
+EMP1120,49,Male,HR,Manager,PhD,Travel_Frequently,15,36441,1,2,4,4,1,4,27,20,14,8,1,False,2,28,Single,2026-02-19
+EMP1121,45,Female,IT,Developer,Master,Travel_Rarely,30,67379,1,4,1,3,1,3,30,12,5,2,5,True,7,29,Married,2025-11-28
+EMP1122,38,Male,Marketing,Analyst,Diploma,Travel_Frequently,40,39352,0,3,2,1,3,3,12,10,1,0,4,True,3,13,Divorced,2025-04-16
+EMP1123,25,Female,Operations,Manager,Master,Travel_Rarely,27,57736,2,3,3,3,2,4,18,1,3,3,2,False,3,25,Single,2025-09-25
+EMP1124,41,Female,Sales,Analyst,PhD,Travel_Rarely,30,49729,2,4,3,2,1,4,26,13,13,4,3,False,6,15,Single,2026-04-26
+EMP1125,52,Female,Marketing,Analyst,Diploma,Non-Travel,28,40162,1,2,2,1,4,3,23,1,2,5,1,True,7,16,Single,2026-02-22
+EMP1126,27,Male,Operations,Analyst,Bachelor,Travel_Frequently,9,55909,1,2,2,4,2,4,19,19,13,10,1,False,0,15,Married,2025-12-05
+EMP1127,33,Female,Operations,Sales Executive,PhD,Travel_Rarely,20,43913,0,4,3,2,2,3,12,16,2,0,6,False,2,19,Divorced,2026-02-05
+EMP1128,34,Male,Finance,Manager,PhD,Travel_Frequently,24,29314,1,2,4,2,1,4,20,20,6,0,1,True,0,15,Single,2026-02-05
+EMP1129,33,Female,Finance,HR Executive,Master,Travel_Rarely,10,85710,0,1,4,4,1,4,28,9,10,8,1,False,3,28,Married,2025-09-03
+EMP1010,22,Female,Operations,Developer,Diploma,Non-Travel,27,70478,1,1,4,1,1,3,28,2,5,2,1,True,6,10,Single,2026-01-04
+EMP1131,35,Male,Marketing,Manager,Bachelor,Travel_Rarely,27,46266,2,3,3,3,3,4,14,1,5,10,4,True,5,14,Divorced,2025-11-20
+EMP1132,21,Male,IT,Analyst,PhD,Travel_Frequently,29,66638,2,2,1,4,3,4,16,12,12,7,1,True,5,28,Married,2025-06-06
+EMP1133,29,Male,HR,HR Executive,PhD,Travel_Frequently,14,98654,3,2,2,1,2,3,10,15,15,10,4,True,4,13,Single,2025-12-31
+EMP1134,51,Male,Finance,Manager,PhD,Travel_Rarely,30,38568,3,3,2,1,1,4,0,5,7,5,4,True,7,11,Married,2025-09-25
+EMP1135,26,Male,Sales,Executive,Master,Travel_Rarely,18,110772,0,3,1,3,2,3,13,17,13,9,0,True,1,19,Divorced,2025-01-12
+EMP1136,45,Male,IT,Developer,Master,Travel_Frequently,1,113334,0,2,4,2,1,3,14,6,1,1,0,False,2,18,Divorced,2025-10-21
+EMP1137,44,Female,Operations,Analyst,Diploma,Non-Travel,3,20548,1,2,1,3,4,3,0,8,2,9,3,False,8,30,Divorced,2026-02-22
+EMP1138,43,Male,Sales,Manager,Bachelor,Non-Travel,2,112208,3,2,2,4,2,4,25,0,0,1,0,False,2,15,Married,2025-05-13
+EMP1139,56,Male,IT,HR Executive,Bachelor,Non-Travel,33,111681,2,4,1,3,3,3,18,3,9,5,2,True,5,14,Married,2026-03-17
+EMP1140,51,Male,Operations,Developer,Bachelor,Travel_Frequently,29,53773,3,2,2,4,4,3,16,14,9,9,2,True,4,22,Divorced,2026-01-29
+EMP1141,58,Female,Sales,Analyst,Master,Travel_Frequently,40,105629,2,1,4,3,4,3,2,3,10,5,4,False,6,30,Divorced,2025-03-17
+EMP1142,36,Male,HR,Developer,Diploma,Non-Travel,3,110173,3,1,3,3,4,3,22,20,7,8,5,True,2,18,Married,2025-02-23
+EMP1143,52,Male,Sales,Analyst,Bachelor,Travel_Frequently,9,27584,0,1,1,3,4,4,12,11,8,5,0,True,8,16,Divorced,2025-02-02
+EMP1144,46,Female,Finance,Manager,Master,Travel_Frequently,10,95715,2,3,1,1,1,4,17,8,3,0,6,False,3,24,Single,2025-10-24
+EMP1145,58,Female,Sales,HR Executive,Master,Travel_Frequently,11,58137,2,1,3,4,1,4,4,5,10,0,5,False,4,21,Divorced,2025-07-02
+EMP1146,27,Male,Operations,Manager,Master,Travel_Rarely,29,64738,0,1,2,2,1,3,23,8,12,3,0,False,2,11,Married,2026-04-06
+EMP1147,31,Male,Sales,Sales Executive,Bachelor,Travel_Rarely,25,77107,3,1,4,3,4,3,5,10,6,3,4,False,0,25,Married,2025-01-12
+EMP1148,35,Female,Sales,Manager,Diploma,Travel_Frequently,24,108691,2,3,2,4,1,4,11,9,0,0,2,True,7,23,Divorced,2025-11-21
+EMP1149,46,Male,Sales,Sales Executive,Master,Travel_Frequently,21,101936,2,1,3,2,3,3,25,3,0,4,0,False,1,24,Divorced,2025-12-10
+EMP1150,56,Male,Sales,HR Executive,PhD,Non-Travel,21,40701,1,3,2,3,4,3,25,9,6,7,0,False,1,27,Divorced,2025-12-20
+EMP1151,56,Female,Marketing,Analyst,Diploma,Non-Travel,2,51832,3,2,2,2,2,4,7,8,0,7,6,False,7,20,Married,2025-12-14
+EMP1152,50,Male,Sales,Sales Executive,Bachelor,Travel_Rarely,33,100726,2,1,2,4,3,4,3,16,8,8,1,False,8,29,Divorced,2025-08-06
+EMP1153,39,Male,HR,HR Executive,Diploma,Non-Travel,3,105389,1,2,4,2,1,4,3,11,7,0,4,True,0,22,Single,2025-01-05
+EMP1154,44,Female,Operations,HR Executive,Diploma,Travel_Rarely,5,93381,1,1,3,4,3,4,1,16,10,0,2,True,8,18,Single,2025-07-21
+EMP1155,38,Male,Operations,Developer,Bachelor,Travel_Frequently,13,29465,0,3,1,2,4,3,20,13,9,9,0,False,3,14,Married,2026-03-21
+EMP1156,59,Female,IT,Manager,Bachelor,Non-Travel,15,37907,2,3,1,4,1,4,25,3,10,7,4,True,6,11,Married,2025-08-01
+EMP1157,27,Female,Finance,Developer,Bachelor,Non-Travel,32,83676,3,2,2,1,4,4,23,12,12,4,2,False,3,21,Single,2026-05-12
+EMP1158,33,Female,IT,HR Executive,Bachelor,Travel_Frequently,36,56121,3,4,2,1,1,4,17,12,4,1,3,True,4,14,Married,2025-10-14
+EMP1159,29,Male,Sales,Developer,PhD,Travel_Frequently,21,101985,2,3,1,4,1,3,28,10,11,10,6,False,2,19,Single,2025-06-23
+EMP1160,57,Female,IT,Sales Executive,Bachelor,Travel_Frequently,11,47827,1,1,4,1,4,4,14,17,13,9,4,True,8,12,Married,2026-03-07
+EMP1161,53,Male,Marketing,Analyst,Diploma,Non-Travel,33,86296,3,4,1,3,3,4,0,1,7,5,2,True,7,10,Single,2026-01-14
+EMP1162,25,Female,Finance,Sales Executive,Bachelor,Travel_Rarely,1,53295,2,2,3,3,3,4,1,8,3,4,0,True,6,21,Single,2026-01-25
+EMP1163,33,Male,Finance,Manager,PhD,Non-Travel,37,81630,3,4,2,3,3,3,18,4,14,5,4,True,4,14,Divorced,2026-01-19
+EMP1164,45,Female,Operations,Sales Executive,Master,Travel_Rarely,12,114358,2,3,2,2,3,4,25,13,7,10,1,True,1,27,Married,2025-09-16
+EMP1165,50,Female,Marketing,Analyst,Diploma,Travel_Frequently,35,65324,1,3,2,4,3,3,27,4,12,5,5,False,6,30,Divorced,2025-04-08
+EMP1166,48,Female,Marketing,Executive,Bachelor,Travel_Rarely,24,96380,1,4,4,3,1,3,26,0,13,5,4,True,5,19,Single,2025-03-13
+EMP1167,36,Male,Sales,Sales Executive,Diploma,Non-Travel,19,32030,1,2,3,4,3,4,19,6,0,9,0,False,3,18,Married,2026-03-11
+EMP1168,55,Female,IT,Developer,PhD,Travel_Rarely,1,108411,0,2,4,3,1,4,27,9,2,6,0,False,4,19,Single,2026-03-24
+EMP1169,44,Male,IT,Developer,Bachelor,Travel_Frequently,21,51599,2,2,2,1,3,4,20,11,7,9,2,False,6,21,Divorced,2025-09-29
+EMP1170,27,Male,Finance,Sales Executive,Diploma,Non-Travel,37,56980,1,3,1,1,2,3,29,0,14,6,0,False,0,21,Divorced,
+EMP1171,40,Female,HR,Executive,PhD,Travel_Frequently,33,58756,1,2,2,1,2,4,4,9,13,8,6,True,3,11,Married,2025-07-23
+EMP1172,25,Male,Marketing,Manager,Master,Travel_Rarely,9,36081,1,1,3,2,2,3,7,6,5,8,6,True,3,19,Married,2025-06-28
+EMP1173,59,Male,Finance,Analyst,PhD,Travel_Rarely,38,73157,0,4,2,3,2,3,12,1,4,8,6,False,6,22,Single,2025-04-28
+EMP1174,30,Female,Marketing,Analyst,Diploma,Non-Travel,29,56460,2,1,2,3,1,4,9,15,4,5,1,False,5,25,Single,2026-01-03
+EMP1175,54,Male,Finance,Sales Executive,Master,Travel_Frequently,17,64516,0,2,4,3,3,3,10,18,3,6,0,True,5,28,Married,2025-12-30
+EMP1176,43,Female,Marketing,Manager,Master,Non-Travel,8,114308,2,3,2,2,2,4,20,12,6,8,6,False,4,25,Married,2025-09-16
+EMP1177,21,Male,Finance,Executive,Diploma,Non-Travel,39,32772,1,1,1,3,4,4,11,16,14,8,0,False,3,19,Married,2025-04-07
+EMP1178,32,Male,Sales,HR Executive,Bachelor,Travel_Frequently,38,109493,3,2,1,4,2,4,25,10,0,8,0,True,0,14,Married,2025-01-07
+EMP1179,22,Male,HR,Analyst,PhD,Travel_Frequently,34,62647,0,1,4,1,4,3,2,17,0,5,2,True,0,24,Divorced,2025-09-13
+EMP1180,42,Male,IT,HR Executive,Diploma,Travel_Frequently,14,58439,0,1,3,2,3,3,13,3,3,6,4,False,6,24,Married,2025-12-07
+EMP1181,21,Male,Operations,Executive,Master,Travel_Frequently,38,22735,1,1,1,4,2,4,1,20,10,3,2,False,8,21,Divorced,2025-08-25
+EMP1182,24,Female,Sales,Manager,Master,Travel_Frequently,10,59655,1,2,1,3,4,3,3,14,5,8,3,False,0,17,Divorced,2025-08-26
+EMP1183,40,Male,Finance,Executive,Master,Non-Travel,19,18191,1,3,1,4,1,4,8,15,10,4,1,False,2,15,Single,2025-05-13
+EMP1184,33,Male,Operations,Executive,Bachelor,Travel_Rarely,26,51757,2,1,3,4,1,3,19,7,2,2,0,True,2,28,Divorced,2025-10-06
+EMP1185,21,Male,Marketing,Analyst,Master,Non-Travel,39,117677,2,1,4,4,2,4,14,1,3,10,3,True,8,25,Single,2025-04-12
+EMP1186,45,Female,Finance,HR Executive,Bachelor,Travel_Rarely,14,65105,0,4,3,2,3,3,2,7,0,2,0,False,6,23,Single,2026-04-02
+EMP1187,26,Female,Marketing,Analyst,Diploma,Non-Travel,17,98232,1,1,1,4,1,3,3,4,14,4,2,True,5,25,Single,2025-03-28
+EMP1188,51,Male,IT,Analyst,Diploma,Travel_Frequently,13,52832,3,3,2,3,2,4,11,18,5,4,3,True,6,20,Divorced,2025-06-03
+EMP1189,26,Male,IT,Developer,Master,Travel_Frequently,13,41994,2,4,2,1,3,3,7,1,12,4,0,True,6,29,Married,2025-09-26
+EMP1190,26,Male,Finance,Analyst,Master,Travel_Rarely,14,43792,0,1,1,1,1,4,15,19,7,9,2,True,0,14,Single,2025-03-26
+EMP1191,32,Male,Sales,Sales Executive,Bachelor,Travel_Rarely,36,95894,3,2,2,4,3,3,0,13,10,1,6,True,3,12,Divorced,2025-09-27
+EMP1192,25,Male,Operations,Analyst,Bachelor,Travel_Rarely,9,59232,0,2,2,3,4,4,0,19,0,1,5,False,8,23,Single,2025-11-08
+EMP1193,58,Male,Finance,Analyst,Master,Travel_Rarely,39,118052,2,1,4,2,1,4,8,18,11,5,3,True,1,22,Single,2025-02-23
+EMP1194,36,Male,Marketing,HR Executive,Diploma,Travel_Frequently,4,54206,1,4,3,2,4,4,9,16,0,0,0,True,1,15,Single,2025-11-13
+EMP1195,50,Female,Marketing,Sales Executive,PhD,Travel_Rarely,28,35528,2,2,3,4,1,3,30,13,7,4,2,False,0,22,Married,2025-04-22
+EMP1196,49,Male,Finance,HR Executive,Master,Travel_Frequently,4,65621,0,2,3,2,4,3,3,19,2,4,4,False,0,28,Divorced,2025-05-14
+EMP1197,33,Male,Finance,Analyst,PhD,Travel_Rarely,25,111070,0,4,1,1,4,3,27,11,1,6,0,False,4,15,Married,2026-05-06
+EMP1198,42,Female,Marketing,Executive,PhD,Travel_Rarely,9,23743,3,3,4,4,1,3,3,7,3,6,5,False,4,25,Divorced,2025-01-01
+EMP1199,38,Male,Operations,Executive,Master,Non-Travel,29,38030,1,3,4,3,1,4,24,11,3,7,4,False,6,19,Single,2025-01-02
+EMP1200,43,Male,Marketing,HR Executive,Master,Travel_Frequently,4,66006,0,2,4,3,1,4,5,8,10,1,1,True,4,13,Married,2025-08-28

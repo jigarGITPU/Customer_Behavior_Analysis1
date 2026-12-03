@@ -1,0 +1,151 @@
+EmployeeID,Department,JobRole,Education,MonthlyIncome,YearsAtCompany,OverTime,PerformanceRating,Attrition
+1999-12-31,Research & Development,Manager,Bachelor,12196.0,2,True,3,False
+2000-12-31,Sales,Laboratory Technician,Doctor,12013.0,2,True,3,True
+2001-12-31,Research & Development,Research Scientist,Doctor,5026.0,5,True,3,True
+2002-12-31,Sales,Manager,High School,5304.0,11,False,3,False
+2003-12-31,Research & Development,Developer,High School,13292.0,16,True,3,True
+2004-12-31,Research & Development,Laboratory Technician,Doctor,12731.0,17,True,4,False
+2005-12-31,Human Resources,Manager,Bachelor,14306.0,15,False,3,False
+2006-12-31,Research & Development,Research Scientist,Master,12414.0,5,False,3,False
+2007-12-31,Research & Development,Developer,Doctor,8031.0,20,True,3,False
+2008-12-31,Human Resources,Research Scientist,Doctor,11734.0,17,False,4,False
+2009-12-31,Sales,Laboratory Technician,Bachelor,3174.0,5,True,4,True
+2010-12-31,Research & Development,Manager,Doctor,2964.0,11,True,3,True
+2011-12-31,Human Resources,Research Scientist,Doctor,3830.0,20,False,3,True
+2012-12-31,Sales,Laboratory Technician,Bachelor,3244.0,11,True,3,False
+2013-12-31,Research & Development,Developer,Doctor,13009.0,6,False,3,False
+2014-12-31,Research & Development,Manager,High School,11949.0,13,False,4,False
+2015-12-31,Research & Development,Manager,High School,6836.0,20,False,3,False
+2016-12-31,Sales,Laboratory Technician,High School,13168.0,10,False,4,True
+2017-12-31,Sales,Manager,High School,5953.0,19,True,4,False
+2018-12-31,Research & Development,Developer,Doctor,11873.0,11,False,3,False
+2019-12-31,Research & Development,Developer,Master,9325.0,17,False,4,False
+2020-12-31,Sales,Manager,High School,12627.0,17,True,3,False
+2021-12-31,Human Resources,Research Scientist,High School,12969.0,18,True,3,False
+2022-12-31,Sales,Research Scientist,Doctor,2996.0,16,False,4,True
+2023-12-31,Human Resources,Developer,Doctor,10659.0,19,True,4,False
+2024-12-31,Human Resources,Research Scientist,Bachelor,12775.0,10,False,4,False
+2025-12-31,Human Resources,Laboratory Technician,High School,11438.0,16,False,3,False
+2026-12-31,Research & Development,Sales Executive,Bachelor,7245.0,1,True,3,False
+2027-12-31,Research & Development,Manager,High School,13017.0,12,True,4,False
+2028-12-31,Human Resources,Laboratory Technician,Master,,11,False,4,False
+2029-12-31,Human Resources,Developer,Doctor,10412.0,4,False,3,False
+2030-12-31,Human Resources,Sales Executive,Doctor,6512.0,14,True,4,True
+2031-12-31,Sales,Developer,Bachelor,13722.0,19,True,4,False
+2032-12-31,Research & Development,Sales Executive,Bachelor,9153.0,10,False,4,False
+2033-12-31,Human Resources,Laboratory Technician,Doctor,7373.0,1,False,4,False
+2034-12-31,Human Resources,Sales Executive,Doctor,9930.0,20,False,4,False
+2035-12-31,Sales,Research Scientist,Doctor,3695.0,16,True,3,False
+2036-12-31,Research & Development,Laboratory Technician,High School,13782.0,9,False,4,False
+2037-12-31,Human Resources,Manager,High School,3481.0,19,True,4,True
+2038-12-31,Research & Development,Developer,Master,5089.0,19,True,3,False
+2039-12-31,Human Resources,Research Scientist,High School,9702.0,8,True,4,False
+2040-12-31,Sales,Manager,Doctor,9309.0,2,False,3,True
+2041-12-31,Sales,Sales Executive,High School,10433.0,19,False,3,False
+2042-12-31,Research & Development,Research Scientist,Bachelor,10109.0,16,True,4,True
+2043-12-31,Sales,Manager,Doctor,5842.0,6,True,3,True
+2044-12-31,Research & Development,Laboratory Technician,High School,8073.0,17,False,4,False
+2045-12-31,Human Resources,Sales Executive,Doctor,12439.0,20,False,3,False
+2046-12-31,Sales,Manager,Bachelor,4853.0,13,True,4,False
+2047-12-31,Human Resources,Sales Executive,Bachelor,7621.0,5,False,4,False
+2048-12-31,Human Resources,Manager,High School,14269.0,8,False,3,False
+2049-12-31,Sales,Developer,Doctor,7731.0,2,False,4,False
+2050-12-31,Sales,Laboratory Technician,Master,14529.0,19,False,3,False
+2051-12-31,Sales,Research Scientist,Bachelor,8158.0,4,True,4,False
+2052-12-31,Human Resources,Manager,Master,9032.0,7,False,3,False
+2053-12-31,Research & Development,Sales Executive,High School,4642.0,1,False,4,False
+2054-12-31,Research & Development,Laboratory Technician,Bachelor,14962.0,15,True,3,False
+2055-12-31,Human Resources,Research Scientist,Master,8570.0,11,True,4,False
+2056-12-31,Human Resources,Sales Executive,Bachelor,10937.0,14,True,4,False
+2057-12-31,Human Resources,Laboratory Technician,Master,11702.0,5,False,3,False
+2058-12-31,Sales,Sales Executive,Doctor,4239.0,14,False,3,False
+2059-12-31,Research & Development,Laboratory Technician,Doctor,7728.0,7,True,3,False
+2060-12-31,Research & Development,Research Scientist,High School,6460.0,14,False,4,False
+2061-12-31,Research & Development,Research Scientist,Bachelor,10142.0,17,False,4,False
+2062-12-31,Research & Development,Sales Executive,Master,4507.0,20,True,3,True
+2063-12-31,Research & Development,Laboratory Technician,High School,6882.0,16,False,3,False
+2064-12-31,Research & Development,Manager,Doctor,9866.0,2,False,3,False
+2065-12-31,Human Resources,Research Scientist,Doctor,6561.0,5,True,3,False
+2066-12-31,Human Resources,Manager,High School,4808.0,17,True,4,False
+2067-12-31,Sales,Manager,Bachelor,4086.0,7,True,3,False
+2068-12-31,Human Resources,Developer,Master,3329.0,18,False,4,True
+2069-12-31,Human Resources,Sales Executive,Doctor,7254.0,11,True,4,False
+2070-12-31,Research & Development,Sales Executive,High School,,16,False,3,False
+2071-12-31,Sales,Sales Executive,Doctor,12582.0,17,False,3,False
+2072-12-31,Research & Development,Laboratory Technician,Doctor,9350.0,13,False,3,False
+2073-12-31,Sales,Research Scientist,Master,6567.0,11,False,3,False
+2074-12-31,Human Resources,Research Scientist,Bachelor,5116.0,6,True,4,False
+2075-12-31,Human Resources,Developer,Bachelor,7864.0,15,True,3,True
+2076-12-31,Research & Development,Developer,Master,11964.0,18,True,3,False
+2077-12-31,Research & Development,Developer,High School,14314.0,11,False,4,False
+2078-12-31,Research & Development,Manager,High School,7623.0,18,False,3,False
+2079-12-31,Human Resources,Sales Executive,Bachelor,5610.0,12,True,4,True
+2080-12-31,Human Resources,Laboratory Technician,Doctor,5110.0,9,True,4,True
+2081-12-31,Human Resources,Research Scientist,Doctor,10663.0,20,True,4,True
+2082-12-31,Sales,Laboratory Technician,High School,10933.0,16,True,4,True
+2083-12-31,Research & Development,Sales Executive,Master,10148.0,7,True,4,False
+2084-12-31,Sales,Sales Executive,Doctor,10671.0,8,True,4,False
+2085-12-31,Human Resources,Research Scientist,High School,7555.0,9,False,4,False
+2086-12-31,Human Resources,Manager,Master,10648.0,18,False,4,False
+2087-12-31,Sales,Developer,Bachelor,2879.0,10,True,4,True
+2088-12-31,Research & Development,Manager,Master,3975.0,8,True,4,True
+2089-12-31,Research & Development,Sales Executive,Bachelor,8942.0,10,False,3,False
+2090-12-31,Human Resources,Sales Executive,High School,10781.0,10,True,4,False
+2091-12-31,Human Resources,Manager,Master,9991.0,7,False,4,False
+2092-12-31,Human Resources,Developer,High School,,16,True,3,True
+2093-12-31,Research & Development,Developer,Bachelor,6024.0,11,False,4,False
+2094-12-31,Sales,Sales Executive,Doctor,12057.0,16,True,4,False
+2095-12-31,Human Resources,Developer,Doctor,8281.0,12,False,4,False
+2096-12-31,Human Resources,Developer,Bachelor,3297.0,18,False,3,False
+2097-12-31,Sales,Research Scientist,Doctor,3328.0,9,True,3,True
+2098-12-31,Research & Development,Research Scientist,Doctor,7109.0,10,False,3,False
+2099-12-31,Human Resources,Laboratory Technician,Master,,4,False,3,False
+2100-12-31,Research & Development,Manager,Master,12289.0,19,True,4,False
+2101-12-31,Human Resources,Sales Executive,Doctor,13219.0,18,False,4,False
+2102-12-31,Research & Development,Developer,Master,13518.0,13,False,4,False
+2103-12-31,Sales,Laboratory Technician,Bachelor,10210.0,13,True,3,True
+2104-12-31,Human Resources,Research Scientist,Master,7181.0,12,True,3,False
+2105-12-31,Human Resources,Developer,Master,11293.0,5,True,4,False
+2106-12-31,Human Resources,Manager,Master,2633.0,10,True,3,False
+2107-12-31,Human Resources,Research Scientist,High School,4261.0,2,False,4,False
+2108-12-31,Human Resources,Sales Executive,Bachelor,9560.0,10,False,3,False
+2109-12-31,Sales,Developer,Doctor,4694.0,3,True,4,True
+2110-12-31,Human Resources,Laboratory Technician,Doctor,6833.0,12,True,4,False
+2111-12-31,Human Resources,Sales Executive,High School,14419.0,15,True,4,False
+2112-12-31,Research & Development,Developer,Master,8492.0,9,False,4,False
+2113-12-31,Human Resources,Developer,Bachelor,9106.0,16,True,4,True
+2114-12-31,Research & Development,Developer,Bachelor,8495.0,7,False,4,False
+2115-12-31,Sales,Developer,Doctor,3241.0,7,False,3,True
+2116-12-31,Research & Development,Developer,High School,9063.0,18,True,4,True
+2117-12-31,Research & Development,Sales Executive,High School,3338.0,9,True,3,True
+2118-12-31,Sales,Manager,High School,11843.0,18,False,3,False
+2119-12-31,Sales,Manager,High School,11704.0,9,False,4,False
+2120-12-31,Research & Development,Sales Executive,Bachelor,5689.0,5,False,3,False
+2121-12-31,Research & Development,Manager,Master,8439.0,4,False,3,False
+2122-12-31,Sales,Laboratory Technician,Doctor,11564.0,20,False,3,False
+2123-12-31,Sales,Laboratory Technician,Bachelor,7228.0,19,False,3,False
+2124-12-31,Sales,Sales Executive,High School,3704.0,8,True,3,True
+2125-12-31,Sales,Laboratory Technician,High School,8829.0,8,True,3,False
+2126-12-31,Sales,Sales Executive,Doctor,10761.0,2,False,4,True
+2127-12-31,Research & Development,Laboratory Technician,Master,9878.0,17,True,3,True
+2128-12-31,Sales,Research Scientist,Master,11508.0,8,True,3,False
+2129-12-31,Human Resources,Sales Executive,Master,7082.0,8,False,3,False
+2130-12-31,Human Resources,Developer,High School,12711.0,2,True,3,True
+2131-12-31,Human Resources,Laboratory Technician,Bachelor,13647.0,4,True,3,False
+2132-12-31,Human Resources,Research Scientist,Bachelor,12511.0,14,True,3,False
+2133-12-31,Sales,Sales Executive,Master,4446.0,11,True,4,False
+2134-12-31,Human Resources,Laboratory Technician,Doctor,4608.0,16,False,4,False
+2135-12-31,Research & Development,Developer,Master,4084.0,4,False,3,False
+2136-12-31,Human Resources,Laboratory Technician,Master,8953.0,5,False,4,False
+2137-12-31,Sales,Research Scientist,Doctor,8614.0,1,False,4,False
+2138-12-31,Human Resources,Manager,Master,8055.0,18,True,3,False
+2139-12-31,Research & Development,Manager,Doctor,11639.0,6,True,3,False
+2140-12-31,Sales,Research Scientist,Doctor,8490.0,14,False,4,False
+2141-12-31,Sales,Research Scientist,Bachelor,14869.0,16,False,3,False
+2142-12-31,Sales,Sales Executive,Doctor,4863.0,16,True,3,False
+2143-12-31,Human Resources,Manager,Master,,7,False,4,False
+2144-12-31,Human Resources,Sales Executive,Doctor,12370.0,10,True,4,False
+2145-12-31,Sales,Laboratory Technician,Master,10841.0,11,True,3,False
+2146-12-31,Human Resources,Research Scientist,Doctor,9076.0,10,True,4,False
+2147-12-31,Research & Development,Sales Executive,Bachelor,10693.0,2,False,3,False
+2148-12-31,Sales,Research Scientist,Master,3159.0,3,True,3,True

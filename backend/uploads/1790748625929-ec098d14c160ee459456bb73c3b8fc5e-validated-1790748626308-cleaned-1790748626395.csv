@@ -1,0 +1,201 @@
+CustomerID,Gender,Age,Tenure,Contract,MonthlyCharges,TotalCharges,Phone,Email,Churn
+0999-12-31,Male,21,46,Two year,39.15,1793.42,+1-555-1000000,user_1000@testdomain.example,false
+1000-12-31,Male,59,27,Month-to-month,93.86,2543.53,+1-555-1000001,user_1001@testdomain.example,false
+1001-12-31,Female,52,32,One year,47.65,1521.44,+1-555-1000002,user_1002@testdomain.example,false
+1002-12-31,Male,71,14,Month-to-month,78.96,1097.45,+1-555-1000003,user_1003@testdomain.example,false
+1003-12-31,Male,18,46,Two year,96.02,4423.82,+1-555-1000004,user_1004@testdomain.example,false
+1004-12-31,Male,23,72,Two year,79.68,5728.95,+1-555-1000005,user_1005@testdomain.example,false
+1005-12-31,Male,66,53,Month-to-month,118.05,6264.86,+1-555-1000006,user_1006@testdomain.example,false
+1006-12-31,Male,72,20,One year,103.26,2055.51,+1-555-1000007,user_1007@testdomain.example,true
+1007-12-31,Female,33,31,Two year,49.62,1531.1,+1-555-1000008,user_1008@testdomain.example,false
+1008-12-31,Male,28,21,Two year,56.09,1185.31,+1-555-1000009,user_1009@testdomain.example,false
+1009-12-31,Male,44,23,Two year,50.23,1164.69,+1-555-1000010,user_1010@testdomain.example,false
+1010-12-31,Male,49,53,Month-to-month,90.8,4803.9,+1-555-1000011,user_1011@testdomain.example,true
+1011-12-31,Male,48,4,Month-to-month,32.66,136.27,+1-555-1000012,user_1012@testdomain.example,true
+1012-12-31,Male,31,23,Two year,24.55,559.95,+1-555-1000013,user_1013@testdomain.example,false
+1013-12-31,Male,73,43,One year,25.45,1096.82,+1-555-1000014,user_1014@testdomain.example,false
+1014-12-31,Male,43,53,Month-to-month,49.21,2606.08,+1-555-1000015,user_1015@testdomain.example,true
+1015-12-31,Female,75,32,One year,114.41,3652.73,+1-555-1000016,user_1016@testdomain.example,true
+1016-12-31,Male,21,35,Month-to-month,83.79,2929.22,+1-555-1000017,user_1017@testdomain.example,true
+1017-12-31,Female,28,21,Month-to-month,95.28,2004.37,+1-555-1000018,user_1018@testdomain.example,true
+1018-12-31,Female,42,14,One year,30.26,424.31,+1-555-1000019,user_1019@testdomain.example,false
+1019-12-31,Male,18,49,One year,21.23,1049.35,+1-555-1000020,user_1020@testdomain.example,false
+1020-12-31,Male,42,5,One year,48.43,244.69,+1-555-1000021,user_1021@testdomain.example,true
+1021-12-31,Female,34,61,Month-to-month,67.87,4147.82,+1-555-1000022,user_1022@testdomain.example,false
+1022-12-31,Female,68,29,One year,54.07,1567.79,+1-555-1000023,user_1023@testdomain.example,false
+1023-12-31,Female,68,26,One year,116.55,3031.12,+1-555-1000024,user_1024@testdomain.example,false
+1024-12-31,Male,47,59,One year,45.25,2672.1,+1-555-1000025,user_1025@testdomain.example,false
+1025-12-31,Male,36,45,One year,106.17,4772.35,+1-555-1000026,user_1026@testdomain.example,false
+1026-12-31,Female,45,40,One year,31.41,1260.09,+1-555-1000027,user_1027@testdomain.example,false
+1027-12-31,Male,62,30,One year,26.53,791.65,+1-555-1000028,user_1028@testdomain.example,true
+1028-12-31,Male,64,29,One year,69.17,2000.48,+1-555-1000029,user_1029@testdomain.example,false
+1029-12-31,Female,68,4,Month-to-month,77.7,302.61,+1-555-1000030,user_1030@testdomain.example,false
+1030-12-31,Male,53,25,One year,88.65,2225.82,+1-555-1000031,user_1031@testdomain.example,false
+1031-12-31,Female,60,52,Month-to-month,35.17,1834.05,+1-555-1000032,user_1032@testdomain.example,true
+1032-12-31,Female,63,43,Two year,101.11,4351.81,+1-555-1000033,user_1033@testdomain.example,false
+1033-12-31,Female,49,36,Two year,114.91,4128.77,+1-555-1000034,user_1034@testdomain.example,false
+1034-12-31,Male,27,9,Month-to-month,28.52,250.01,+1-555-1000035,user_1035@testdomain.example,false
+1035-12-31,Female,30,36,One year,44.82,1609.51,+1-555-1000036,user_1036@testdomain.example,false
+1036-12-31,Male,36,45,Month-to-month,75.81,3402.03,+1-555-1000037,user_1037@testdomain.example,true
+1037-12-31,Female,31,66,Two year,61.62,4063.41,+1-555-1000038,user_1038@testdomain.example,false
+1038-12-31,Male,21,52,Month-to-month,79.61,4130.84,+1-555-1000039,user_1039@testdomain.example,false
+1039-12-31,Female,55,69,Two year,81.84,5644.13,+1-555-1000040,user_1040@testdomain.example,false
+1040-12-31,Female,65,43,Month-to-month,97.57,4194.12,+1-555-1000041,user_1041@testdomain.example,true
+1041-12-31,Male,52,4,Month-to-month,58.04,227.04,+1-555-1000042,user_1042@testdomain.example,true
+1042-12-31,Male,21,15,Month-to-month,110.85,1660.99,+1-555-1000043,user_1043@testdomain.example,true
+1043-12-31,Male,65,34,Month-to-month,49.74,1694.8,+1-555-1000044,user_1044@testdomain.example,true
+1044-12-31,Male,38,23,Month-to-month,78.85,1807.15,+1-555-1000045,user_1045@testdomain.example,false
+1045-12-31,Female,21,34,Two year,62.88,2131.42,+1-555-1000046,user_1046@testdomain.example,false
+1046-12-31,Male,21,5,Month-to-month,76.86,386.49,+1-555-1000047,user_1047@testdomain.example,false
+1047-12-31,Male,55,14,Month-to-month,26.02,361.93,+1-555-1000048,user_1048@testdomain.example,true
+1048-12-31,Male,48,56,Month-to-month,116.01,6500.22,+1-555-1000049,user_1049@testdomain.example,false
+1049-12-31,Female,50,45,One year,29.92,1346.35,+1-555-1000050,user_1050@testdomain.example,false
+1050-12-31,Female,72,41,Two year,96.27,3948.73,+1-555-1000051,user_1051@testdomain.example,false
+1051-12-31,Female,51,56,Month-to-month,82.55,4617.44,+1-555-1000052,user_1052@testdomain.example,false
+1052-12-31,Female,28,66,Two year,46.46,3069.12,+1-555-1000053,user_1053@testdomain.example,false
+1053-12-31,Male,21,15,Month-to-month,28.12,420.99,+1-555-1000054,user_1054@testdomain.example,false
+1054-12-31,Female,50,50,One year,43.99,2202.84,+1-555-1000055,user_1055@testdomain.example,false
+1055-12-31,Female,23,25,Two year,75.2,1887.98,+1-555-1000056,user_1056@testdomain.example,false
+1056-12-31,Male,72,33,One year,35.65,1175.76,+1-555-1000057,user_1057@testdomain.example,false
+1057-12-31,Female,29,6,One year,60.85,360.85,+1-555-1000058,user_1058@testdomain.example,false
+1058-12-31,Male,22,56,Month-to-month,88.94,4981.57,+1-555-1000059,user_1059@testdomain.example,true
+1059-12-31,Male,56,1,Two year,66.99,58.47,+1-555-1000060,user_1060@testdomain.example,false
+1060-12-31,Male,22,67,Two year,23.26,1567.32,+1-555-1000061,user_1061@testdomain.example,false
+1061-12-31,Male,61,69,Two year,48.81,3377.64,+1-555-1000062,user_1062@testdomain.example,false
+1062-12-31,Female,73,26,Two year,48.27,1251,+1-555-1000063,user_1063@testdomain.example,false
+1063-12-31,Female,33,47,Month-to-month,105.96,4989.36,+1-555-1000064,user_1064@testdomain.example,true
+1064-12-31,Female,43,56,Month-to-month,27.12,1522.53,+1-555-1000065,user_1065@testdomain.example,true
+1065-12-31,Male,25,9,One year,43.34,389.2,+1-555-1000066,user_1066@testdomain.example,true
+1066-12-31,Female,74,43,Month-to-month,46.46,1993.82,+1-555-1000067,user_1067@testdomain.example,true
+1067-12-31,Male,54,41,Two year,99.12,4073.91,+1-555-1000068,user_1068@testdomain.example,false
+1068-12-31,Male,33,16,Month-to-month,78.98,1270.75,+1-555-1000069,user_1069@testdomain.example,true
+1069-12-31,Male,55,39,One year,100.39,3907.34,+1-555-1000070,user_1070@testdomain.example,true
+1070-12-31,Female,56,65,Two year,39.78,2583.33,+1-555-1000071,user_1071@testdomain.example,false
+1071-12-31,Female,20,40,Two year,31.48,1256.38,+1-555-1000072,user_1072@testdomain.example,false
+1072-12-31,Female,57,53,One year,42.48,2247.36,+1-555-1000073,user_1073@testdomain.example,false
+1073-12-31,Male,23,42,One year,34.9,1469.79,+1-555-1000074,user_1074@testdomain.example,false
+1074-12-31,Male,44,52,Two year,46.56,2411.56,+1-555-1000075,user_1075@testdomain.example,false
+1075-12-31,Female,60,38,Month-to-month,34.22,1306.96,+1-555-1000076,user_1076@testdomain.example,false
+1076-12-31,Male,55,71,Month-to-month,25.96,1841.08,+1-555-1000077,user_1077@testdomain.example,false
+1077-12-31,Female,54,17,Two year,99.26,1677.58,+1-555-1000078,user_1078@testdomain.example,false
+1078-12-31,Female,51,25,Two year,79.5,1994.8,+1-555-1000079,user_1079@testdomain.example,false
+1079-12-31,Female,38,54,Two year,102.42,5536.25,+1-555-1000080,user_1080@testdomain.example,true
+1080-12-31,Male,34,49,Month-to-month,112.12,5503.35,+1-555-1000081,user_1081@testdomain.example,true
+1081-12-31,Female,31,23,Month-to-month,63.92,,+1-555-1000082,user_1082@testdomain.example,true
+1082-12-31,Male,60,39,Two year,66.87,2612.83,+1-555-1000083,user_1083@testdomain.example,false
+1083-12-31,Male,63,52,One year,50.41,2627.98,+1-555-1000084,user_1084@testdomain.example,false
+1084-12-31,Female,38,71,Two year,60.25,4285.81,+1-555-1000085,user_1085@testdomain.example,false
+1085-12-31,Female,33,1,Two year,47.22,52.73,+1-555-1000086,user_1086@testdomain.example,false
+1086-12-31,Female,34,39,Month-to-month,74,2880.6,+1-555-1000087,user_1087@testdomain.example,false
+1087-12-31,Female,43,37,Two year,63.78,2365.9,+1-555-1000088,user_1088@testdomain.example,false
+1088-12-31,Male,26,27,Month-to-month,79.8,2148.98,+1-555-1000089,user_1089@testdomain.example,false
+1089-12-31,Male,60,56,One year,108.94,6094.44,+1-555-1000090,user_1090@testdomain.example,true
+1090-12-31,Female,59,42,Two year,93.45,3919.91,+1-555-1000091,user_1091@testdomain.example,false
+1091-12-31,Male,37,60,One year,80.37,4827.31,+1-555-1000092,user_1092@testdomain.example,true
+1092-12-31,Male,47,57,Two year,22.59,1292.98,+1-555-1000093,user_1093@testdomain.example,false
+1093-12-31,Male,38,57,One year,42.89,2448.35,+1-555-1000094,user_1094@testdomain.example,false
+1094-12-31,Male,66,28,Month-to-month,87.43,2440.78,+1-555-1000095,user_1095@testdomain.example,false
+1095-12-31,Male,22,66,Two year,106.05,6991.24,+1-555-1000096,user_1096@testdomain.example,false
+1096-12-31,Female,18,61,Two year,78.71,4803.86,+1-555-1000097,user_1097@testdomain.example,false
+1097-12-31,Male,47,22,One year,22.07,476.33,+1-555-1000098,user_1098@testdomain.example,false
+1098-12-31,Female,57,11,Month-to-month,96.48,1067.05,+1-555-1000099,user_1099@testdomain.example,true
+1099-12-31,Female,54,37,One year,102.14,3769.85,+1-555-1000100,user_1100@testdomain.example,false
+1100-12-31,Female,24,66,One year,77.62,5120.22,+1-555-1000101,user_1101@testdomain.example,false
+1101-12-31,Female,22,43,Month-to-month,96.31,4133.96,+1-555-1000102,user_1102@testdomain.example,true
+1102-12-31,Male,52,12,One year,37.52,458.43,+1-555-1000103,user_1103@testdomain.example,false
+1103-12-31,Male,31,31,One year,71.9,2225.43,+1-555-1000104,user_1104@testdomain.example,false
+1104-12-31,Female,50,40,Two year,64.22,2567.11,+1-555-1000105,user_1105@testdomain.example,false
+1105-12-31,Female,34,29,One year,47.82,1380.8,+1-555-1000106,user_1106@testdomain.example,false
+1106-12-31,Male,26,26,Two year,119.69,3117.67,+1-555-1000107,user_1107@testdomain.example,true
+1107-12-31,Female,40,19,Month-to-month,63.59,1215.74,+1-555-1000108,user_1108@testdomain.example,true
+1108-12-31,Female,74,4,One year,101.42,403,+1-555-1000109,user_1109@testdomain.example,false
+1109-12-31,Male,22,6,Month-to-month,116.91,701.5,+1-555-1000110,user_1110@testdomain.example,true
+1110-12-31,Female,74,32,Two year,67,2139.45,+1-555-1000111,user_1111@testdomain.example,false
+1111-12-31,Male,33,61,Two year,60.83,3703.92,+1-555-1000112,user_1112@testdomain.example,false
+1112-12-31,Female,41,10,Two year,52.11,529.38,+1-555-1000113,user_1113@testdomain.example,true
+1113-12-31,Male,36,59,One year,30.46,,+1-555-1000114,user_1114@testdomain.example,false
+1114-12-31,Male,28,54,Two year,36.08,1957.67,+1-555-1000115,user_1115@testdomain.example,false
+1115-12-31,Female,46,25,Two year,61.16,1524.9,+1-555-1000116,user_1116@testdomain.example,false
+1116-12-31,Male,71,50,One year,69.55,3484.91,+1-555-1000117,user_1117@testdomain.example,false
+1117-12-31,Male,52,64,One year,86.26,5526.72,+1-555-1000118,user_1118@testdomain.example,false
+1118-12-31,Female,63,52,One year,60.05,3121.97,+1-555-1000119,user_1119@testdomain.example,false
+1119-12-31,Male,37,32,Two year,96.05,3065.11,+1-555-1000120,user_1120@testdomain.example,false
+1120-12-31,Male,57,19,Two year,23.67,454.81,+1-555-1000121,user_1121@testdomain.example,false
+1121-12-31,Female,69,1,One year,28.81,23.32,+1-555-1000122,user_1122@testdomain.example,false
+1122-12-31,Female,59,14,One year,45.24,636.89,+1-555-1000123,user_1123@testdomain.example,false
+1123-12-31,Male,51,55,Month-to-month,31.59,1740.94,+1-555-1000124,user_1124@testdomain.example,false
+1124-12-31,Male,18,29,Month-to-month,97.25,2818.2,+1-555-1000125,user_1125@testdomain.example,true
+1125-12-31,Female,60,23,One year,106.49,2456.18,+1-555-1000126,user_1126@testdomain.example,true
+1126-12-31,Female,70,67,One year,102.49,6867.98,+1-555-1000127,user_1127@testdomain.example,false
+1127-12-31,Male,53,60,Month-to-month,20.12,1199.01,+1-555-1000128,user_1128@testdomain.example,false
+1128-12-31,Male,37,7,One year,106.94,746.47,+1-555-1000129,user_1129@testdomain.example,false
+1129-12-31,Male,60,72,Two year,66.2,4761.69,+1-555-1000130,user_1130@testdomain.example,false
+1130-12-31,Male,24,32,Two year,25.42,805.91,+1-555-1000131,user_1131@testdomain.example,false
+1131-12-31,Male,74,16,Two year,71.84,1146.81,+1-555-1000132,user_1132@testdomain.example,false
+1132-12-31,Female,26,59,One year,82.26,4858.32,+1-555-1000133,user_1133@testdomain.example,false
+1133-12-31,Male,34,18,One year,69.85,1252.54,+1-555-1000134,user_1134@testdomain.example,false
+1134-12-31,Male,25,60,Month-to-month,64.2,3849.62,+1-555-1000135,user_1135@testdomain.example,false
+1135-12-31,Male,74,68,One year,25.16,1713.65,+1-555-1000136,user_1136@testdomain.example,false
+1136-12-31,Female,24,72,One year,46.71,3360.55,+1-555-1000137,user_1137@testdomain.example,false
+1137-12-31,Male,65,41,Month-to-month,33.1,1360.6,+1-555-1000138,user_1138@testdomain.example,true
+1138-12-31,Female,53,57,One year,48.8,2781.03,+1-555-1000139,user_1139@testdomain.example,false
+1139-12-31,Female,27,65,Month-to-month,108.08,7027.59,+1-555-1000140,user_1140@testdomain.example,false
+1140-12-31,Male,35,55,One year,68.47,3774.71,+1-555-1000141,user_1141@testdomain.example,false
+1141-12-31,Male,36,71,One year,22.89,1621.75,+1-555-1000142,user_1142@testdomain.example,false
+1142-12-31,Female,56,58,One year,83,4816.2,+1-555-1000143,user_1143@testdomain.example,false
+1143-12-31,Female,31,21,One year,99.93,,+1-555-1000144,user_1144@testdomain.example,false
+1144-12-31,Female,63,61,Two year,90.98,5552.49,+1-555-1000145,user_1145@testdomain.example,false
+1145-12-31,Female,39,58,Two year,51.08,2961.93,+1-555-1000146,user_1146@testdomain.example,false
+1146-12-31,Female,31,34,One year,21.37,730.6,+1-555-1000147,user_1147@testdomain.example,false
+1147-12-31,Male,61,32,Two year,60.8,,+1-555-1000148,user_1148@testdomain.example,false
+1148-12-31,Male,58,36,Month-to-month,42.47,1521.25,+1-555-1000149,user_1149@testdomain.example,false
+1149-12-31,Male,72,67,Two year,104.14,6968.29,+1-555-1000150,user_1150@testdomain.example,true
+1150-12-31,Male,34,63,Month-to-month,31.35,1965.79,+1-555-1000151,user_1151@testdomain.example,false
+1151-12-31,Female,50,31,Month-to-month,114.71,3565.93,+1-555-1000152,user_1152@testdomain.example,true
+1152-12-31,Male,49,36,Month-to-month,84.77,3044.04,+1-555-1000153,user_1153@testdomain.example,true
+1153-12-31,Male,34,57,Two year,35.4,2012.5,+1-555-1000154,user_1154@testdomain.example,false
+1154-12-31,Male,75,10,One year,113.27,1133.45,+1-555-1000155,user_1155@testdomain.example,true
+1155-12-31,Male,72,37,One year,49.19,1817.8,+1-555-1000156,user_1156@testdomain.example,false
+1156-12-31,Male,21,31,Two year,90.54,2804.16,+1-555-1000157,user_1157@testdomain.example,false
+1157-12-31,Male,23,35,Month-to-month,61.55,2163.24,+1-555-1000158,user_1158@testdomain.example,false
+1158-12-31,Male,58,43,Two year,68.25,,+1-555-1000159,user_1159@testdomain.example,false
+1159-12-31,Male,45,41,One year,67.22,,+1-555-1000160,user_1160@testdomain.example,false
+1160-12-31,Male,71,70,Two year,65.68,4599.35,+1-555-1000161,user_1161@testdomain.example,false
+1161-12-31,Female,35,11,Two year,34.46,,+1-555-1000162,user_1162@testdomain.example,false
+1162-12-31,Male,20,18,One year,39.06,710.79,+1-555-1000163,user_1163@testdomain.example,false
+1163-12-31,Male,18,20,One year,79.94,,+1-555-1000164,user_1164@testdomain.example,false
+1164-12-31,Female,39,30,Month-to-month,94.63,2845.57,+1-555-1000165,user_1165@testdomain.example,true
+1165-12-31,Female,67,50,Month-to-month,33.65,1684.81,+1-555-1000166,user_1166@testdomain.example,true
+1166-12-31,Male,26,20,One year,26.98,548.38,+1-555-1000167,user_1167@testdomain.example,false
+1167-12-31,Male,58,28,Month-to-month,97.27,2719.15,+1-555-1000168,user_1168@testdomain.example,true
+1168-12-31,Female,34,9,One year,105.44,952.77,+1-555-1000169,user_1169@testdomain.example,false
+1169-12-31,Male,28,54,Two year,53.99,2909.81,+1-555-1000170,user_1170@testdomain.example,false
+1170-12-31,Female,65,53,Month-to-month,98.77,5233.7,+1-555-1000171,user_1171@testdomain.example,true
+1171-12-31,Female,46,43,One year,46.72,2003.68,+1-555-1000172,user_1172@testdomain.example,false
+1172-12-31,Male,53,70,Two year,20.26,1415.45,+1-555-1000173,user_1173@testdomain.example,false
+1173-12-31,Male,63,60,Two year,92.61,,+1-555-1000174,user_1174@testdomain.example,true
+1174-12-31,Male,45,54,One year,103.75,5599.85,+1-555-1000175,user_1175@testdomain.example,false
+1175-12-31,Female,53,8,One year,77.99,631.95,+1-555-1000176,user_1176@testdomain.example,false
+1176-12-31,Female,18,27,Two year,85.99,2324.63,+1-555-1000177,user_1177@testdomain.example,true
+1177-12-31,Female,25,54,Two year,106.53,5743.83,+1-555-1000178,user_1178@testdomain.example,false
+1178-12-31,Female,22,50,One year,64.65,3228.02,+1-555-1000179,user_1179@testdomain.example,false
+1179-12-31,Female,74,3,One year,68.43,214.65,+1-555-1000180,user_1180@testdomain.example,true
+1180-12-31,Male,62,49,Two year,53.24,2617.74,+1-555-1000181,user_1181@testdomain.example,false
+1181-12-31,Male,75,62,Two year,96.29,5976.46,+1-555-1000182,user_1182@testdomain.example,true
+1182-12-31,Male,27,1,One year,57.72,49.55,+1-555-1000183,user_1183@testdomain.example,false
+1183-12-31,Female,52,46,One year,113.29,5205.58,+1-555-1000184,user_1184@testdomain.example,false
+1184-12-31,Female,20,39,Two year,106.96,4174.23,+1-555-1000185,user_1185@testdomain.example,true
+1185-12-31,Male,71,50,One year,118.08,5913.42,+1-555-1000186,user_1186@testdomain.example,false
+1186-12-31,Male,41,54,One year,43.88,2360.53,+1-555-1000187,user_1187@testdomain.example,false
+1187-12-31,Male,55,69,One year,58.3,4019.37,+1-555-1000188,user_1188@testdomain.example,false
+1188-12-31,Male,53,70,One year,105.6,7401.78,+1-555-1000189,user_1189@testdomain.example,false
+1189-12-31,Female,27,29,Month-to-month,61.08,1777.06,+1-555-1000190,user_1190@testdomain.example,true
+1190-12-31,Male,45,63,Month-to-month,51.82,3258.76,+1-555-1000191,user_1191@testdomain.example,true
+1191-12-31,Female,26,29,Two year,67.3,1958.3,+1-555-1000192,user_1192@testdomain.example,false
+1192-12-31,Male,20,35,Month-to-month,111.34,3897.98,+1-555-1000193,user_1193@testdomain.example,true
+1193-12-31,Female,37,56,One year,58.12,,+1-555-1000194,user_1194@testdomain.example,false
+1194-12-31,Female,41,63,Month-to-month,118.84,7493.18,+1-555-1000195,user_1195@testdomain.example,false
+1195-12-31,Male,75,4,Two year,99.24,391.62,+1-555-1000196,user_1196@testdomain.example,true
+1196-12-31,Male,68,50,Two year,85.2,4265.49,+1-555-1000197,user_1197@testdomain.example,false
+1197-12-31,Female,73,44,Two year,35.21,1555.01,+1-555-1000198,user_1198@testdomain.example,false
+1198-12-31,Male,20,52,Month-to-month,116.48,6058.88,+1-555-1000199,user_1199@testdomain.example,true

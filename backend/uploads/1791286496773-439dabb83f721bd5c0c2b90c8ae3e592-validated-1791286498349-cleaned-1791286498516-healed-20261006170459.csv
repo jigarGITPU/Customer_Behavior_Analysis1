@@ -1,0 +1,200 @@
+CustomerID,Gender,Age,Tenure,MonthlyCharges,Contract,Email,Phone,TechSupport,OnlineSecurity,InternetService,PaymentMethod,NumOfProducts,IsActiveMember,Complaints,Satisfaction,Churn
+1000-12-31,Male,58,14,22.63,Month-to-month,customer1@retentioniq.test,+15551001,Yes,Yes,DSL,Mailed check,4,False,0,1.0,False
+1001-12-31,Female,50,3,78.93,One year,customer2@retentioniq.test,+15551002,No,Yes,Fiber optic,Bank transfer,4,True,0,2.0,False
+1002-12-31,Male,35,19,42.61,One year,customer3@retentioniq.test,+15551003,No,Yes,DSL,Credit card,3,True,4,3.0,False
+1003-12-31,Female,52,15,122.18,Month-to-month,customer4@retentioniq.test,+15551004,No,Yes,Fiber optic,Electronic check,1,False,5,2.0,True
+1004-12-31,Male,72,29,110.98,Month-to-month,customer5@retentioniq.test,+15551005,No,Yes,Fiber optic,Mailed check,3,True,1,3.0,False
+1005-12-31,Male,52,31,37.16,Month-to-month,customer6@retentioniq.test,+15551006,No internet service,No internet service,No,Bank transfer,2,True,0,2.0,False
+1006-12-31,Male,43,34,26.95,Two year,customer7@retentioniq.test,+15551007,No,Yes,Fiber optic,Bank transfer,4,True,5,4.0,False
+1007-12-31,Female,26,31,98.22,Month-to-month,customer8@retentioniq.test,+15551008,No,No,Fiber optic,Electronic check,3,False,1,5.0,False
+1008-12-31,Female,66,6,110.42,Month-to-month,customer9@retentioniq.test,+15551009,No,Yes,DSL,Electronic check,4,True,4,4.0,False
+1009-12-31,Male,61,14,91.58,Month-to-month,customer10@retentioniq.test,+15551010,No,Yes,DSL,Bank transfer,3,True,1,4.0,False
+1010-12-31,Male,80,64,100.01,Month-to-month,customer11@retentioniq.test,+15551011,No,Yes,DSL,Bank transfer,2,True,1,5.0,False
+1011-12-31,Male,49,2,31.75,Month-to-month,customer12@retentioniq.test,+15551012,No internet service,No internet service,No,Electronic check,3,False,0,2.0,True
+1012-12-31,Female,64,62,105.68,Two year,customer13@retentioniq.test,+15551013,Yes,Yes,Fiber optic,Mailed check,4,False,2,5.0,False
+1013-12-31,Male,77,69,99.3,One year,customer14@retentioniq.test,+15551014,No,No,Fiber optic,Electronic check,4,True,0,2.0,False
+1014-12-31,Male,39,2,81.77,Month-to-month,customer15@retentioniq.test,+15551015,,Yes,DSL,Mailed check,2,False,0,3.0,True
+1015-12-31,Male,35,62,42.49,Month-to-month,customer16@retentioniq.test,+15551016,No internet service,No internet service,No,Electronic check,4,False,3,4.0,True
+1016-12-31,Female,24,55,57.2,Month-to-month,customer17@retentioniq.test,+15551017,No internet service,No internet service,No,Electronic check,1,False,0,4.0,False
+1017-12-31,Male,33,24,39.97,Month-to-month,customer18@retentioniq.test,+15551018,No,No,Fiber optic,Electronic check,2,False,3,5.0,True
+1018-12-31,Female,59,69,107.78,Two year,customer19@retentioniq.test,+15551019,No internet service,No internet service,No,Mailed check,2,False,3,4.0,False
+1019-12-31,Female,73,51,114.76,Month-to-month,customer20@retentioniq.test,+15551020,No,No,DSL,Mailed check,4,True,3,5.0,False
+1020-12-31,Male,30,37,42.86,Month-to-month,customer21@retentioniq.test,+15551021,Yes,No,Fiber optic,Electronic check,1,False,4,4.0,True
+1021-12-31,Male,79,65,28.41,Month-to-month,customer22@retentioniq.test,+15551022,Yes,No,Fiber optic,Electronic check,1,False,4,5.0,True
+1022-12-31,Female,44,72,74.89,Two year,customer23@retentioniq.test,+15551023,No,Yes,DSL,Bank transfer,3,True,1,3.0,False
+1023-12-31,Male,77,9,20.98,One year,customer24@retentioniq.test,+15551024,Yes,Yes,Fiber optic,Mailed check,2,True,1,3.0,False
+1024-12-31,Male,41,36,36.56,Two year,customer25@retentioniq.test,+15551025,Yes,No,Fiber optic,Mailed check,1,False,2,,False
+1025-12-31,Female,35,36,83.51,One year,customer26@retentioniq.test,+15551026,No,No,DSL,Electronic check,3,False,0,4.0,False
+1026-12-31,Male,18,42,100.97,One year,customer27@retentioniq.test,+15551027,No,No,DSL,Bank transfer,1,False,0,2.0,False
+1027-12-31,Female,55,70,35.55,Month-to-month,customer28@retentioniq.test,+15551028,Yes,No,DSL,Credit card,2,False,5,1.0,True
+1028-12-31,Female,80,19,117.21,Month-to-month,customer29@retentioniq.test,+15551029,Yes,No,DSL,Mailed check,1,False,5,3.0,True
+1029-12-31,Female,35,20,102.67,Month-to-month,customer30@retentioniq.test,+15551030,No internet service,No internet service,No,Bank transfer,4,False,1,4.0,False
+1030-12-31,Female,70,29,43.41,One year,customer31@retentioniq.test,+15551031,No,Yes,Fiber optic,Bank transfer,3,True,5,5.0,False
+1031-12-31,Female,78,3,32.11,Two year,customer32@retentioniq.test,+15551032,No,Yes,DSL,Electronic check,1,True,2,3.0,False
+1032-12-31,Female,42,24,46.75,One year,customer33@retentioniq.test,+15551033,Yes,No,DSL,Electronic check,4,False,5,3.0,False
+1033-12-31,Male,64,38,73.25,One year,customer34@retentioniq.test,+15551034,No,Yes,DSL,Bank transfer,2,True,5,4.0,False
+1034-12-31,Female,43,70,107.54,Month-to-month,customer35@retentioniq.test,+15551035,No,No,DSL,Mailed check,4,True,5,2.0,True
+1035-12-31,Male,60,10,49.8,One year,customer36@retentioniq.test,+15551036,Yes,Yes,Fiber optic,Electronic check,3,False,1,2.0,False
+1036-12-31,Male,33,60,84.18,One year,customer37@retentioniq.test,+15551037,Yes,No,Fiber optic,Electronic check,4,True,1,2.0,False
+1037-12-31,Female,67,54,42.98,Two year,customer38@retentioniq.test,+15551038,No,Yes,Fiber optic,Bank transfer,2,False,3,2.0,False
+1038-12-31,Female,78,56,84.33,One year,customer39@retentioniq.test,+15551039,No,Yes,Fiber optic,Credit card,4,True,2,2.0,False
+1039-12-31,Male,58,30,48.83,Month-to-month,customer40@retentioniq.test,+15551040,No,No,DSL,Credit card,3,False,1,2.0,True
+1040-12-31,Male,62,19,94.17,Month-to-month,customer41@retentioniq.test,+15551041,No,No,Fiber optic,Credit card,1,False,3,4.0,True
+1041-12-31,Female,48,0,118.99,Month-to-month,customer42@retentioniq.test,+15551042,No,Yes,Fiber optic,Electronic check,4,False,2,4.0,False
+1042-12-31,Male,42,43,90.23,One year,customer43@retentioniq.test,+15551043,No,Yes,Fiber optic,Electronic check,1,True,4,5.0,False
+1043-12-31,Female,59,54,34.25,Month-to-month,customer44@retentioniq.test,+15551044,No,No,DSL,Bank transfer,2,True,2,3.0,False
+1044-12-31,Male,66,53,46.49,Month-to-month,customer45@retentioniq.test,+15551045,Yes,No,DSL,Mailed check,2,False,5,1.0,True
+1045-12-31,Male,30,2,85.24,Month-to-month,customer46@retentioniq.test,+15551046,Yes,Yes,Fiber optic,Mailed check,4,True,2,2.0,False
+1046-12-31,Male,79,39,31.35,Month-to-month,customer47@retentioniq.test,+15551047,No,No,DSL,Bank transfer,2,False,4,2.0,True
+1047-12-31,Female,72,15,103.6,One year,customer48@retentioniq.test,+15551048,No,No,DSL,Electronic check,1,True,0,4.0,False
+1048-12-31,Female,45,46,86.74,Two year,customer49@retentioniq.test,+15551049,No,Yes,Fiber optic,Bank transfer,3,True,3,4.0,False
+1049-12-31,Female,72,31,107.23,Month-to-month,customer50@retentioniq.test,+15551050,No internet service,No internet service,No,Bank transfer,2,True,4,5.0,False
+1050-12-31,Male,19,63,109.35,Month-to-month,customer51@retentioniq.test,+15551051,No,No,DSL,Electronic check,3,True,4,1.0,True
+1051-12-31,Female,33,52,71.3,One year,customer52@retentioniq.test,+15551052,No,No,Fiber optic,Mailed check,1,False,2,2.0,False
+1052-12-31,Male,37,47,69.69,Month-to-month,customer53@retentioniq.test,+15551053,No,No,Fiber optic,Electronic check,4,True,2,3.0,False
+1053-12-31,Female,64,24,53.13,One year,customer54@retentioniq.test,+15551054,No internet service,No internet service,No,Bank transfer,2,False,1,4.0,False
+1054-12-31,Female,80,12,107.43,Month-to-month,customer55@retentioniq.test,+15551055,No,Yes,Fiber optic,Mailed check,2,True,0,,False
+1055-12-31,Female,58,62,30.77,Month-to-month,customer56@retentioniq.test,+15551056,No,No,DSL,Electronic check,3,False,0,3.0,True
+1056-12-31,Male,70,8,62.07,Month-to-month,customer57@retentioniq.test,+15551057,Yes,Yes,Fiber optic,Credit card,2,True,0,2.0,False
+1057-12-31,Male,56,28,101.45,Month-to-month,customer58@retentioniq.test,+15551058,No internet service,No internet service,No,Electronic check,3,True,2,5.0,False
+1058-12-31,Female,78,26,85.68,Month-to-month,customer59@retentioniq.test,+15551059,Yes,Yes,DSL,Credit card,1,False,0,4.0,False
+1059-12-31,Male,36,4,44.31,One year,customer60@retentioniq.test,+15551060,No,Yes,Fiber optic,Credit card,2,True,5,5.0,False
+1060-12-31,Female,25,69,43.6,Month-to-month,customer61@retentioniq.test,+15551061,Yes,Yes,DSL,Credit card,1,False,2,5.0,False
+1061-12-31,Male,25,59,92.31,One year,customer62@retentioniq.test,+15551062,No internet service,No internet service,No,Credit card,4,True,0,5.0,False
+1062-12-31,Female,65,41,83.39,Month-to-month,customer63@retentioniq.test,+15551063,Yes,No,DSL,Bank transfer,1,False,3,5.0,True
+1063-12-31,Male,29,55,86.65,Month-to-month,customer64@retentioniq.test,+15551064,No,No,DSL,Bank transfer,3,True,5,1.0,True
+1064-12-31,Male,44,63,50.26,Two year,customer65@retentioniq.test,+15551065,Yes,No,Fiber optic,Credit card,1,True,2,3.0,False
+1065-12-31,Female,73,65,106.62,Month-to-month,customer66@retentioniq.test,+15551066,No internet service,No internet service,No,Credit card,4,True,0,2.0,False
+1066-12-31,Male,58,56,99.8,Month-to-month,customer67@retentioniq.test,+15551067,No,No,Fiber optic,Mailed check,4,False,0,5.0,False
+1067-12-31,Female,37,70,21.44,Month-to-month,customer68@retentioniq.test,+15551068,Yes,No,DSL,Credit card,1,False,3,3.0,True
+1068-12-31,Female,71,61,122.93,Month-to-month,customer69@retentioniq.test,+15551069,No,Yes,Fiber optic,Bank transfer,2,False,2,4.0,False
+1069-12-31,Female,70,0,49.7,Month-to-month,customer70@retentioniq.test,+15551070,No,Yes,Fiber optic,Credit card,4,True,2,3.0,False
+1070-12-31,Female,77,41,111.31,Two year,customer71@retentioniq.test,+15551071,No,Yes,DSL,Credit card,4,False,2,4.0,False
+1071-12-31,Male,60,19,72.01,Month-to-month,customer72@retentioniq.test,+15551072,No,Yes,Fiber optic,Mailed check,4,False,4,4.0,True
+1072-12-31,Male,44,19,27.86,One year,customer73@retentioniq.test,+15551073,No,Yes,DSL,Electronic check,3,True,2,4.0,False
+1073-12-31,Male,33,36,124.73,One year,customer74@retentioniq.test,+15551074,Yes,Yes,Fiber optic,Electronic check,4,False,5,3.0,False
+1074-12-31,Female,38,7,50.8,Month-to-month,customer75@retentioniq.test,+15551075,No,Yes,DSL,Mailed check,2,False,0,5.0,False
+1075-12-31,Female,49,18,44.38,One year,customer76@retentioniq.test,+15551076,Yes,No,Fiber optic,Bank transfer,3,False,0,4.0,False
+1076-12-31,Female,58,54,92.48,Month-to-month,customer77@retentioniq.test,+15551077,No,No,DSL,Bank transfer,1,False,3,5.0,False
+1077-12-31,Female,62,37,22.3,Two year,customer78@retentioniq.test,+15551078,Yes,Yes,Fiber optic,Mailed check,4,True,1,5.0,False
+1078-12-31,Female,58,24,85.19,One year,customer79@retentioniq.test,+15551079,Yes,Yes,Fiber optic,Mailed check,1,True,3,1.0,False
+1079-12-31,Female,23,37,54.31,Month-to-month,customer80@retentioniq.test,+15551080,No,No,DSL,Electronic check,2,True,3,3.0,True
+1080-12-31,Male,47,9,34.78,Two year,customer81@retentioniq.test,+15551081,No internet service,No internet service,No,Bank transfer,4,True,0,4.0,False
+1081-12-31,Female,52,15,67.75,One year,customer82@retentioniq.test,+15551082,No,No,Fiber optic,Mailed check,1,False,3,1.0,False
+1082-12-31,Female,59,8,86.72,Month-to-month,customer83@retentioniq.test,+15551083,No,Yes,Fiber optic,Electronic check,2,False,0,3.0,True
+1083-12-31,Female,24,30,113.16,Month-to-month,customer84@retentioniq.test,+15551084,No,Yes,Fiber optic,Bank transfer,4,False,3,5.0,True
+1084-12-31,Female,20,47,42.81,Month-to-month,customer85@retentioniq.test,+15551085,No,Yes,DSL,Mailed check,3,True,3,4.0,False
+1085-12-31,Male,79,15,119.65,Two year,customer86@retentioniq.test,+15551086,Yes,Yes,DSL,Electronic check,1,True,1,2.0,False
+1086-12-31,Female,71,70,41.75,Month-to-month,customer87@retentioniq.test,+15551087,No internet service,No internet service,No,Mailed check,3,False,4,1.0,True
+1087-12-31,Female,26,69,46.32,Month-to-month,customer88@retentioniq.test,+15551088,Yes,Yes,Fiber optic,Electronic check,1,True,1,5.0,False
+1088-12-31,Male,29,33,25.5,One year,customer89@retentioniq.test,+15551089,Yes,No,Fiber optic,Credit card,4,True,4,5.0,False
+1089-12-31,Female,50,28,119.27,Month-to-month,customer90@retentioniq.test,+15551090,No,No,Fiber optic,Electronic check,1,False,3,4.0,True
+1090-12-31,Female,49,56,27.72,Month-to-month,customer91@retentioniq.test,+15551091,Yes,Yes,Fiber optic,Credit card,3,True,3,5.0,False
+1091-12-31,Female,50,55,30.41,One year,customer92@retentioniq.test,+15551092,No internet service,No internet service,No,Bank transfer,2,True,3,2.0,False
+1092-12-31,Male,70,58,61.87,One year,customer93@retentioniq.test,+15551093,No,No,DSL,Electronic check,3,False,5,4.0,False
+1093-12-31,Female,71,10,29.79,Month-to-month,customer94@retentioniq.test,+15551094,Yes,Yes,Fiber optic,Electronic check,3,False,3,3.0,True
+1094-12-31,Female,79,36,83.04,Two year,customer95@retentioniq.test,+15551095,Yes,Yes,Fiber optic,Electronic check,4,False,0,3.0,True
+1095-12-31,Female,66,35,80.28,Two year,customer96@retentioniq.test,+15551096,Yes,No,Fiber optic,Bank transfer,1,False,2,3.0,False
+1096-12-31,Female,18,23,111.34,One year,customer97@retentioniq.test,+15551097,Yes,Yes,Fiber optic,Bank transfer,1,False,3,4.0,False
+1097-12-31,Male,28,47,52.72,Month-to-month,customer98@retentioniq.test,+15551098,No internet service,No internet service,No,Electronic check,1,False,1,2.0,True
+1098-12-31,Female,35,56,89.5,Month-to-month,customer99@retentioniq.test,+15551099,No,Yes,Fiber optic,Credit card,1,True,3,1.0,True
+1099-12-31,Female,51,39,24.77,Month-to-month,customer100@retentioniq.test,+15551100,Yes,Yes,Fiber optic,Bank transfer,3,False,1,3.0,True
+1100-12-31,Female,25,0,72.23,Month-to-month,customer101@retentioniq.test,+15551101,Yes,No,DSL,Electronic check,1,True,5,1.0,True
+1101-12-31,Male,47,9,110.52,One year,customer102@retentioniq.test,+15551102,No,No,Fiber optic,Credit card,1,True,0,3.0,False
+1102-12-31,Male,71,46,29.25,Two year,customer103@retentioniq.test,+15551103,No,Yes,DSL,Bank transfer,4,True,5,3.0,False
+1103-12-31,Male,67,21,28.02,One year,customer104@retentioniq.test,+15551104,Yes,No,Fiber optic,Bank transfer,3,False,1,1.0,False
+1104-12-31,Female,30,22,83.25,One year,customer105@retentioniq.test,+15551105,Yes,No,Fiber optic,Bank transfer,4,True,5,5.0,False
+1105-12-31,Female,27,56,27.17,Month-to-month,customer106@retentioniq.test,+15551106,No,Yes,DSL,Electronic check,3,False,2,4.0,False
+1106-12-31,Male,21,47,107.33,Month-to-month,customer107@retentioniq.test,+15551107,No internet service,No internet service,No,Credit card,1,True,3,5.0,False
+1107-12-31,Male,76,24,53.76,Month-to-month,customer108@retentioniq.test,+15551108,Yes,No,DSL,Electronic check,1,True,5,1.0,False
+1108-12-31,Male,33,56,124.05,Month-to-month,customer109@retentioniq.test,+15551109,No,No,Fiber optic,Bank transfer,3,True,3,3.0,False
+1109-12-31,Female,22,42,29.92,One year,customer110@retentioniq.test,+15551110,Yes,No,DSL,Mailed check,1,False,2,3.0,False
+1110-12-31,Female,56,10,52.51,Month-to-month,customer111@retentioniq.test,+15551111,Yes,Yes,Fiber optic,Mailed check,4,True,0,3.0,False
+1111-12-31,Male,78,27,55.88,One year,customer112@retentioniq.test,+15551112,Yes,Yes,DSL,Bank transfer,1,True,0,5.0,False
+1112-12-31,Female,74,16,82.71,Month-to-month,customer113@retentioniq.test,+15551113,Yes,No,DSL,Bank transfer,1,True,2,2.0,False
+1113-12-31,Female,66,57,44.57,Month-to-month,customer114@retentioniq.test,+15551114,No internet service,No internet service,No,Credit card,4,False,2,5.0,False
+1114-12-31,Female,67,36,101.7,Month-to-month,customer115@retentioniq.test,+15551115,Yes,Yes,Fiber optic,Electronic check,2,True,0,4.0,False
+1115-12-31,Female,63,66,109.37,Month-to-month,customer116@retentioniq.test,+15551116,No,No,Fiber optic,Bank transfer,2,True,0,2.0,False
+1116-12-31,Male,77,3,63.56,Month-to-month,customer117@retentioniq.test,+15551117,No,Yes,Fiber optic,Bank transfer,3,False,0,3.0,True
+1117-12-31,Female,68,18,34.45,Month-to-month,customer118@retentioniq.test,+15551118,Yes,No,Fiber optic,Mailed check,4,False,0,1.0,True
+1118-12-31,Male,71,19,77.62,One year,customer119@retentioniq.test,+15551119,Yes,No,Fiber optic,Credit card,2,True,0,1.0,False
+1119-12-31,Female,58,58,26.59,Two year,customer120@retentioniq.test,+15551120,Yes,Yes,Fiber optic,Mailed check,2,True,3,1.0,False
+1120-12-31,Female,54,53,39.67,One year,customer121@retentioniq.test,+15551121,No,Yes,Fiber optic,Bank transfer,1,True,3,1.0,False
+1121-12-31,Female,34,2,57.49,Month-to-month,customer122@retentioniq.test,+15551122,Yes,No,DSL,Mailed check,2,False,2,5.0,False
+1122-12-31,Male,71,59,122.99,Month-to-month,customer123@retentioniq.test,+15551123,Yes,Yes,DSL,Mailed check,4,False,2,2.0,True
+1123-12-31,Male,74,5,53.14,Month-to-month,customer124@retentioniq.test,+15551124,No,No,Fiber optic,Bank transfer,1,False,2,3.0,True
+1124-12-31,Female,35,15,103.93,Month-to-month,customer125@retentioniq.test,+15551125,No,No,Fiber optic,Bank transfer,3,False,3,4.0,False
+1125-12-31,Female,69,10,96.34,Month-to-month,customer126@retentioniq.test,+15551126,Yes,No,Fiber optic,Bank transfer,3,False,0,3.0,True
+1126-12-31,Female,46,54,37.5,Month-to-month,customer127@retentioniq.test,+15551127,No,No,Fiber optic,Mailed check,3,False,0,4.0,False
+1127-12-31,Female,78,3,34.99,One year,customer128@retentioniq.test,+15551128,Yes,Yes,Fiber optic,Credit card,1,False,5,3.0,True
+1128-12-31,Female,78,72,23.4,Month-to-month,customer129@retentioniq.test,+15551129,No,No,Fiber optic,Credit card,4,False,4,2.0,True
+1129-12-31,Male,38,35,46.21,Month-to-month,customer130@retentioniq.test,+15551129,No,No,Fiber optic,Bank transfer,1,True,2,4.0,False
+1130-12-31,Male,62,62,41.02,Month-to-month,customer131@retentioniq.test,+15551131,Yes,No,DSL,Bank transfer,1,True,5,3.0,False
+1131-12-31,Male,75,38,109.39,One year,customer132@retentioniq.test,+15551132,No internet service,No internet service,No,Mailed check,2,True,4,2.0,False
+1132-12-31,Female,68,17,44.86,Month-to-month,customer133@retentioniq.test,+15551133,No,No,Fiber optic,Credit card,2,False,0,3.0,True
+1133-12-31,Female,51,52,100.76,Two year,customer134@retentioniq.test,+15551134,No,Yes,DSL,Mailed check,4,True,5,5.0,False
+1134-12-31,Male,74,70,87.18,Month-to-month,customer135@retentioniq.test,+15551135,No internet service,No internet service,No,Bank transfer,4,False,0,5.0,False
+1135-12-31,Female,28,20,53.88,One year,customer136@retentioniq.test,+15551136,No,Yes,DSL,Mailed check,3,False,5,5.0,False
+1136-12-31,Male,58,38,84.51,Month-to-month,customer137@retentioniq.test,+15551137,Yes,Yes,Fiber optic,Bank transfer,3,False,0,1.0,True
+1137-12-31,Female,59,26,100.53,Month-to-month,customer138@retentioniq.test,+15551138,No,No,Fiber optic,Credit card,3,True,1,4.0,False
+1138-12-31,Female,22,7,36.6,Month-to-month,customer139@retentioniq.test,+15551139,No,Yes,Fiber optic,Mailed check,3,True,5,3.0,True
+1140-12-31,Male,78,49,110.74,Month-to-month,customer141@retentioniq.test,+15551141,No internet service,No internet service,No,Mailed check,2,True,4,3.0,True
+1141-12-31,Female,49,65,69.02,Two year,customer142@retentioniq.test,+15551142,Yes,No,Fiber optic,Electronic check,4,False,1,5.0,False
+1142-12-31,Female,21,36,71.96,Two year,customer143@retentioniq.test,+15551143,No,No,Fiber optic,Bank transfer,1,False,3,2.0,False
+1143-12-31,Female,66,51,58.42,Month-to-month,customer144@retentioniq.test,+15551144,Yes,No,Fiber optic,Bank transfer,3,False,3,5.0,True
+1144-12-31,Female,70,15,33.51,Month-to-month,customer145@retentioniq.test,+15551145,No,No,Fiber optic,Electronic check,2,False,4,5.0,True
+1145-12-31,Male,20,4,34.39,Month-to-month,customer146@retentioniq.test,+15551146,No,Yes,Fiber optic,Credit card,2,True,4,3.0,True
+1146-12-31,Male,57,38,82.34,Month-to-month,customer147@retentioniq.test,+15551147,No,No,Fiber optic,Credit card,4,False,2,3.0,True
+1147-12-31,Female,55,39,103.66,One year,customer148@retentioniq.test,+15551148,Yes,No,Fiber optic,Mailed check,3,False,5,1.0,False
+1148-12-31,Male,51,48,35.52,One year,customer149@retentioniq.test,+15551149,Yes,Yes,DSL,Credit card,1,True,2,4.0,False
+1149-12-31,Female,62,26,63.09,One year,customer150@retentioniq.test,+15551150,No internet service,No internet service,No,Credit card,1,False,4,2.0,False
+1150-12-31,Female,51,48,52.94,Month-to-month,customer151@retentioniq.test,+15551151,No internet service,No internet service,No,Mailed check,3,True,5,3.0,False
+1151-12-31,Female,79,31,49.3,Month-to-month,customer152@retentioniq.test,+15551152,No internet service,No internet service,No,Bank transfer,3,True,5,2.0,True
+1152-12-31,Female,48,44,78.85,Two year,customer153@retentioniq.test,+15551153,No,Yes,Fiber optic,Electronic check,4,True,2,2.0,False
+1153-12-31,Male,36,10,56.37,Month-to-month,customer154@retentioniq.test,+15551154,No,Yes,DSL,Electronic check,2,True,4,3.0,True
+1154-12-31,Male,57,30,45.46,One year,customer155@retentioniq.test,+15551155,Yes,Yes,Fiber optic,Mailed check,1,True,2,4.0,False
+1155-12-31,Male,18,70,122.68,Month-to-month,customer156@retentioniq.test,+15551156,No,No,Fiber optic,Electronic check,2,True,2,3.0,False
+1156-12-31,Female,59,29,76.19,One year,customer157@retentioniq.test,+15551157,No internet service,No internet service,No,Credit card,2,True,1,1.0,False
+1157-12-31,Female,29,37,112.06,Month-to-month,customer158@retentioniq.test,+15551158,Yes,No,Fiber optic,Mailed check,3,True,5,5.0,False
+1158-12-31,Female,72,64,69.14,Month-to-month,customer159@retentioniq.test,+15551159,Yes,No,DSL,Mailed check,3,False,0,3.0,False
+1159-12-31,Male,29,51,106.83,Month-to-month,customer160@retentioniq.test,+15551160,Yes,Yes,DSL,Bank transfer,2,True,2,2.0,False
+1160-12-31,Female,42,30,66.91,Month-to-month,customer161@retentioniq.test,+15551161,Yes,No,DSL,Bank transfer,3,False,0,1.0,True
+1161-12-31,Female,28,51,92.04,Two year,customer162@retentioniq.test,+15551162,No internet service,No internet service,No,Mailed check,3,False,5,3.0,False
+1162-12-31,Female,32,17,70.21,Month-to-month,customer163@retentioniq.test,+15551163,No internet service,No internet service,No,Mailed check,3,True,5,5.0,False
+1163-12-31,Male,66,31,91.44,One year,customer164@retentioniq.test,+15551164,No,No,Fiber optic,Mailed check,1,False,0,5.0,False
+1164-12-31,Female,28,41,109.72,Month-to-month,customer165@retentioniq.test,+15551165,No,Yes,Fiber optic,Credit card,4,False,3,2.0,True
+1165-12-31,Male,54,7,78.67,One year,customer166@retentioniq.test,+15551166,Yes,No,DSL,Electronic check,3,False,5,2.0,False
+1166-12-31,Male,45,44,93.54,Month-to-month,customer167@retentioniq.test,+15551167,Yes,No,DSL,Credit card,1,True,3,2.0,False
+1167-12-31,Female,41,48,67.1,Two year,customer168@retentioniq.test,+15551168,Yes,Yes,Fiber optic,Mailed check,3,False,1,5.0,False
+1168-12-31,Male,64,28,107.66,One year,customer169@retentioniq.test,+15551169,No internet service,No internet service,No,Mailed check,4,True,4,4.0,False
+1169-12-31,Male,47,44,36.29,Month-to-month,customer170@retentioniq.test,+15551170,No internet service,No internet service,No,Mailed check,1,False,5,4.0,True
+1170-12-31,Male,31,8,30.59,Month-to-month,customer171@retentioniq.test,+15551171,Yes,Yes,Fiber optic,Electronic check,1,True,3,2.0,True
+1171-12-31,Male,26,64,124.32,Month-to-month,customer172@retentioniq.test,+15551172,No internet service,No internet service,No,Mailed check,3,True,1,3.0,False
+1172-12-31,Female,44,38,48.89,One year,customer173@retentioniq.test,+15551173,Yes,No,Fiber optic,Credit card,4,False,2,4.0,False
+1173-12-31,Female,44,19,51.49,Month-to-month,customer174@retentioniq.test,+15551174,Yes,Yes,Fiber optic,Credit card,3,False,3,1.0,True
+1174-12-31,Male,53,67,34.08,Month-to-month,customer175@retentioniq.test,+15551175,Yes,No,DSL,Bank transfer,3,False,4,2.0,True
+1175-12-31,Male,42,5,111.73,Month-to-month,customer176@retentioniq.test,+15551176,Yes,No,Fiber optic,Mailed check,2,True,2,1.0,False
+1176-12-31,Female,79,15,98.42,One year,customer177@retentioniq.test,+15551177,No internet service,No internet service,No,Bank transfer,2,True,1,5.0,False
+1177-12-31,Female,42,59,76.03,Month-to-month,customer178@retentioniq.test,+15551178,No,No,DSL,Bank transfer,1,True,2,2.0,False
+1178-12-31,Male,44,5,79.07,Month-to-month,customer179@retentioniq.test,+15551179,No,No,DSL,Credit card,3,False,1,3.0,True
+1179-12-31,Male,54,31,72.43,One year,customer180@retentioniq.test,+15551180,No,No,Fiber optic,Mailed check,4,True,1,3.0,False
+1180-12-31,Male,64,69,71.27,Two year,customer181@retentioniq.test,+15551181,Yes,Yes,Fiber optic,Mailed check,1,False,0,4.0,False
+1181-12-31,Female,22,19,20.96,Month-to-month,customer182@retentioniq.test,+15551182,No,No,Fiber optic,Electronic check,1,False,4,5.0,True
+1182-12-31,Male,19,67,95.83,Month-to-month,customer183@retentioniq.test,+15551183,No,Yes,DSL,Mailed check,1,False,4,2.0,True
+1183-12-31,Male,57,67,46.5,Month-to-month,customer184@retentioniq.test,+15551184,Yes,No,Fiber optic,Bank transfer,4,True,4,2.0,True
+1184-12-31,Male,61,10,88.64,Two year,customer185@retentioniq.test,+15551185,Yes,No,Fiber optic,Electronic check,4,True,4,4.0,False
+1185-12-31,Female,62,21,28.68,Two year,customer186@retentioniq.test,+15551186,No,Yes,Fiber optic,Bank transfer,1,False,1,5.0,False
+1186-12-31,Male,20,9,91.87,Month-to-month,customer187@retentioniq.test,+15551187,Yes,Yes,Fiber optic,Credit card,3,False,1,5.0,False
+1187-12-31,Female,77,9,51.42,One year,customer188@retentioniq.test,+15551188,No,No,Fiber optic,Electronic check,4,False,5,1.0,False
+1188-12-31,Male,24,55,44.38,Month-to-month,customer189@retentioniq.test,+15551189,No,No,Fiber optic,Bank transfer,1,True,3,4.0,False
+1189-12-31,Male,53,48,65.34,One year,customer190@retentioniq.test,+15551190,Yes,No,Fiber optic,Credit card,2,False,0,3.0,False
+1190-12-31,Male,63,19,97.66,Month-to-month,customer191@retentioniq.test,+15551191,Yes,No,DSL,Electronic check,4,True,2,1.0,False
+1191-12-31,Female,29,55,67.13,One year,customer192@retentioniq.test,+15551192,Yes,Yes,Fiber optic,Credit card,3,False,4,5.0,False
+1192-12-31,Female,18,37,63.45,One year,customer193@retentioniq.test,+15551193,Yes,Yes,Fiber optic,Bank transfer,4,False,1,3.0,False
+1193-12-31,Male,49,18,26.64,Month-to-month,customer194@retentioniq.test,+15551194,No,Yes,Fiber optic,Credit card,3,True,1,4.0,False
+1194-12-31,Male,24,17,51.99,Two year,customer195@retentioniq.test,+15551195,No,No,DSL,Bank transfer,4,True,3,5.0,False
+1195-12-31,Female,38,25,70.3,Month-to-month,customer196@retentioniq.test,+15551196,No,No,Fiber optic,Credit card,4,False,2,4.0,False
+1196-12-31,Male,41,14,117.87,Month-to-month,customer197@retentioniq.test,+15551197,No internet service,No internet service,No,Credit card,2,False,5,4.0,True
+1197-12-31,Male,69,37,107.28,Month-to-month,customer198@retentioniq.test,+15551198,No,No,Fiber optic,Credit card,2,True,1,3.0,False
+1198-12-31,Male,68,48,27.77,Two year,customer199@retentioniq.test,+15551199,No,No,Fiber optic,Electronic check,1,True,5,5.0,False
+1199-12-31,Male,67,31,89.05,Month-to-month,customer200@retentioniq.test,+15551200,Yes,No,Fiber optic,Bank transfer,3,True,0,1.0,False
